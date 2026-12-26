@@ -1,0 +1,12 @@
+name = "simple_two_sided"
+version = "1.0.0"
+defaultTargets = ["SimpleGamma"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "SimpleGamma"
+roots = ["Claim", "Common", "PosOps", "Kernel", "SeriesBase", "Weights", "Agreement", "LinearDef", "Euler", "InverseJet", "GridSort", "GridLabels", "GridWeight", "GridTransform", "GridOp", "GridFinal", "InverseSeries", "RationalPart", "RegularCorrection", "Eliminate", "GridJet", "BlockProj", "BlockTouch", "BlockLayout", "BlockDescent", "BlockCut", "BlockCount", "BlockBinary", "BlockSub", "BlockFinal", "BridgeAlgebra", "BridgeJet", "BridgeOperator", "BridgeLower", "BridgeLinear", "Basis", "RunWord", "BridgeNat", "BridgeLow", "BridgeMap", "BridgeCone", "BridgeProbe", "BridgeTriangular", "BridgeFinal", "BridgeAll", "Components", "Absorption", "PositiveRhs", "Theorem"]
