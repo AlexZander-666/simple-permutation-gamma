@@ -1,0 +1,39 @@
+n 4 total labels 0
+ label->word sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+ roundtrip OK, all words simple, no collision, reversion agrees
+n 5 total labels 0
+ label->word sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+ roundtrip OK, all words simple, no collision, reversion agrees
+n 6 total labels 22
+ label->word sha256 0cf9a89c1ecde90c6d2bc31ad5e7c2b9bd2b35274a573f3ebab9b9280118eec5
+ e 1 B3 1 from1 1 from2 0 unused 0
+ e 2 B3 14 from1 0 from2 14 unused 0
+ e 3 B3 7 from1 2 from2 5 unused 0
+ roundtrip OK, all words simple, no collision, reversion agrees
+n 7 total labels 114
+ label->word sha256 113ca523075405b1621ba143a6c71ed0e5d568ffeadd5ec16197f01ea91f1f0b
+ e 2 B3 40 from1 0 from2 40 unused 0
+ e 3 B3 144 from1 0 from2 34 unused 110
+ e 4 B3 40 from1 0 from2 40 unused 0
+ roundtrip OK, all words simple, no collision, reversion agrees
+n 13 total labels 42960
+ label->word sha256 224876c1f81451fa5917cb8f3ef511a15ad46c3e1ff545ca1d535e38fbfd1aca
+ e 3 B3 14 from1 0 from2 2 unused 12
+ e 4 B3 6888 from1 0 from2 1092 unused 5796
+ e 5 B3 147784 from1 0 from2 11822 unused 135962
+ e 6 B3 470820 from1 0 from2 11620 unused 459200
+ e 7 B3 307454 from1 0 from2 12362 unused 295092
+ e 8 B3 38908 from1 0 from2 5880 unused 33028
+ e 9 B3 532 from1 0 from2 182 unused 350
+ roundtrip OK, all words simple, no collision, reversion agrees
+n 14 total labels 97318
+ label->word sha256 14ff9bb27bf1ef28acd5bb5ce61d5e8ea532c217b8923ab4003e19e2312b4824
+ e 3 B3 1 from1 0 from2 0 unused 1
+ e 4 B3 2820 from1 0 from2 315 unused 2505
+ e 5 B3 149325 from1 15 from2 11988 unused 137322
+ e 6 B3 1022140 from1 0 from2 32280 unused 989860
+ e 7 B3 1442400 from1 30 from2 23145 unused 1419225
+ e 8 B3 460026 from1 0 from2 25425 unused 434601
+ e 9 B3 26850 from1 10 from2 4080 unused 22760
+ e 10 B3 120 from1 0 from2 30 unused 90
+ roundtrip OK, all words simple, no collision, reversion agrees

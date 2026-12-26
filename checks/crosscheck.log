@@ -1,0 +1,20 @@
+1 base ok
+2 base ok
+3 base ok
+4 raw permutations and all labels ok, terms 1 count 2
+5 raw permutations and all labels ok, terms 1 count 6
+6 raw permutations and all labels ok, terms 3 count 46
+7 raw permutations and all labels ok, terms 4 count 338
+8 raw permutations and all labels ok, terms 6 count 2926
+9 raw permutations and all labels ok, terms 8 count 28146
+10 two polynomial routes ok, terms 11 count 298526
+11 two polynomial routes ok, terms 13 count 3454434
+12 two polynomial routes ok, terms 18 count 43286526
+13 two polynomial routes ok, terms 21 count 583835650
+14 two polynomial routes ok, terms 26 count 8433987582
+fixed level 1 factorization and common truncation ok
+fixed level 2 factorization and common truncation ok
+fixed level 3 factorization and common truncation ok
+fixed level 4 factorization and common truncation ok
+fixed level 5 factorization and common truncation ok
+PASS tight endpoints, invalid weakened case, perturbed coefficient controls

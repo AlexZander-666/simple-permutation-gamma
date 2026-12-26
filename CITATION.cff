@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint."
+title: "Lean verification for Two-sided gamma-positivity of the descent polynomial of simple permutations"
+type: software
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+    email: blackwhitez246@gmail.com
+  - family-names: Luo
+    given-names: Xiaojuan
+    affiliation: East China University of Science and Technology
+    email: luoxj@ecust.edu.cn
+version: 1.0.0
+date-released: 2026-12-26
+repository-code: "https://github.com/AlexZander-666/simple-permutation-gamma"
+preferred-citation:
+  type: article
+  title: "Two-sided gamma-positivity of the descent polynomial of simple permutations"
+  year: 2026
+  authors:
+    - family-names: Zuo
+      given-names: Bowen
+    - family-names: Luo
+      given-names: Xiaojuan
