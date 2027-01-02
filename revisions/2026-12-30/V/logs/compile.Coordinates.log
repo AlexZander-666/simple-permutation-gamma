@@ -1,0 +1,8 @@
+'SimpleTwoSided.Examples.pointExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.addExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.expansion4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.expansion5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.expansion6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.coordinates4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.coordinates5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.Examples.coordinates6' depends on axioms: [propext, Classical.choice, Quot.sound]

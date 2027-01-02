@@ -1,0 +1,3 @@
+'SimpleTwoSided.G21.recover_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.recover_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.solver_negative' depends on axioms: [propext, Classical.choice, Quot.sound]

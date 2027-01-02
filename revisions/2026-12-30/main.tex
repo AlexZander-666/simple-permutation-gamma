@@ -1,0 +1,749 @@
+\documentclass[nomarks,notimes]{dmtcs-episciences}
+\usepackage{amsmath,amssymb,booktabs,microtype}
+\usepackage[round]{natbib}
+\hypersetup{hidelinks,pdfauthor={Bowen Zuo and Xiaojuan Luo},
+ pdftitle={Two-sided gamma-positivity of the descent polynomial of simple permutations},
+ pdfsubject={Enumerative combinatorics},
+ pdfkeywords={simple permutations, inverse descents, two-sided Eulerian polynomials, gamma-positivity}}
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\fi
+\makeatletter
+\def\@firsthead{\hfill\thepage}
+\def\@copyright{}
+\let\@oddfoot\@empty
+\let\@evenfoot\@empty
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\B}{\mathcal B}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\des}{\operatorname{des}}
+\newcommand{\simp}{\operatorname{Simp}}
+\newcommand{\dd}{\mathrm{d}}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\title[Two-sided $\gamma$-positivity for simple permutations]{Two-sided $\gamma$-positivity of the descent\\polynomial of simple permutations}
+\author[Bowen Zuo and Xiaojuan Luo]{Bowen Zuo\and Xiaojuan Luo}
+\affiliation{East China University of Science and Technology, Shanghai, China}
+\keywords{simple permutations, inverse descents, two-sided Eulerian polynomials, $\gamma$-positivity}
+\setlength{\bibsep}{3pt plus 1pt}
+\begin{document}
+\maketitle
+\begin{abstract}
+Lin proved two-sided $\gamma$-positivity for the joint distribution of descents and inverse descents on all permutations.
+Adin, Bagno, Eisenberg, Reches and Sigron conjectured the same property for simple permutations and reported computer verification through length twelve.
+We prove their conjecture for every $n\ge1$.
+The joint enumerator is a nonnegative integer combination of
+\mbox{$(st)^i(s+t)^j(1+st)^{n-1-2i-j}$}, where $i,j\ge0$ and $2i+j\le n-1$.
+We derive a recurrence by inverting the generating function for all permutations under composition.
+Two endpoint restrictions on increasing runs compensate for a negative term in the linear recurrence.
+For the nonlinear part, we show that two quotients with a common denominator have nonnegative coefficients.
+\end{abstract}
+
+\section{Introduction}
+
+Write $2413$ in increasing runs as $24\mid13$. Its inverse is $3142=3\mid14\mid2$.
+The bars give one descent in the first permutation and two in the second.
+Together they contribute
+\[
+ st^2+s^2t=st(s+t)
+\]
+when $s$ counts descents and $t$ counts inverse descents.
+The contribution $st^2$ of $2413$ alone lacks the symmetry in $s,t$ that the pair exhibits.
+These are the only permutations of length four in which no two or three consecutive positions contain a set of consecutive values.
+Indeed, forbidding consecutive values at adjacent positions leaves the path $2$--$4$--$1$--$3$ of allowed pairs.
+The two triples along this path have value sets $\{1,2,4\}$ and $\{1,3,4\}$.
+
+An \emph{interval} of a permutation $\pi$ of $[n]=\{1,\ldots,n\}$ is a nonempty segment of positions whose values form a set of consecutive integers.
+A permutation is \emph{simple} if every interval has size $1$ or $n$. Let $\simp_n$ denote this set of permutations.
+Put
+\[
+ d(\pi)=\des(\pi)=|\{r:1\le r<n,\ \pi(r)>\pi(r+1)\}|,\qquad
+ e(\pi)=\des(\pi^{-1}).
+\]
+Writing $\mathfrak S_n$ for the symmetric group on $[n]$, we compare
+\[
+ S_n(s,t)=\sum_{\pi\in\simp_n}s^{d(\pi)}t^{e(\pi)},\qquad
+ A_n(s,t)=\sum_{\pi\in\mathfrak S_n}s^{d(\pi)}t^{e(\pi)}.
+\]
+For brevity set $p=st$, $y=s+t$ and $z=1+st$.
+Our convention includes $1$, $12$ and $21$ among simple permutations. In length three a neighbour of $2$ always differs from it by one. Thus
+\[
+ S_1=1,\qquad S_2=z,\qquad S_3=0,\qquad S_4=py.
+\]
+
+For $A_n$, Gessel conjectured a nonnegative integral expansion in the products
+$p^iy^jz^\ell$ with $2i+j+\ell=n-1$.
+\citet[Theorem~4]{lin} proved the conjecture and determined the support.
+His enumerator is $pA_n$ by inversion symmetry, and his indices correspond to $(i+1,\ell)$ here.
+Thus the coefficient in $A_n$ is positive precisely when $(i+1)(i+\ell+1)\ge n$.
+Substitution builds all permutations from simple ones.
+\citet[Theorem~37]{adin} used it to deduce Gessel's assertion from its analogue for $S_n$.
+Going backwards requires subtracting the nonsimple contributions, which need not preserve coefficient signs.
+
+\citet{adin} reported computer verification through length twelve.
+Our earlier preprint \citep{zuo} proved their Conjecture~3 (Conjecture~1.3 in preprint version~2). Here we give a signed support argument and carry out the induction in independent variables.
+
+\begin{theorem}\label{thm:main}
+For every integer $n\ge1$ there is a unique family of nonnegative integers
+$\gamma_{n,i,j}$ indexed by $i,j\ge0$ with $2i+j\le n-1$ such that
+\begin{equation}\label{eq:main}
+ S_n(s,t)=\sum_{\substack{i,j\ge0\\2i+j\le n-1}}
+ \gamma_{n,i,j}(st)^i(s+t)^j(1+st)^{n-1-2i-j}.
+\end{equation}
+\end{theorem}
+
+This proves Conjecture~6.4 of \citet{block}, the hypothesis of their Theorem~6.5 on blockwise simple permutations.
+Their Definition~1.1 builds that class from the singleton using only simple skeletons of length at least four.
+
+\paragraph{Where the signs enter.}
+Consider a product $p^iy^jz^\ell$ with $2i+j+\ell=n-1$.
+Two multipliers in the recurrence from length $n$ to length $n+1$ will have the signs of
+\[
+ (i+1)(i+j+1)-n-2 \qquad\text{and}\qquad (i+1)(i+\ell+1)-n.
+\]
+The second bound agrees with Lin's condition for $A_n$.
+The first requires two extra units from simplicity. At length four both differences vanish for $py$. For $pz$, which occurs in $A_4$, the first difference is $4-6=-2$.
+Section~\ref{sec:support} uses increasing runs to exclude such terms before any signs are known.
+Sections~\ref{sec:inv} and~\ref{sec:linear} derive the recurrence by compositional inversion and identify both multipliers.
+Section~\ref{sec:quot} combines a negative correction with a fraction before expanding its denominator.
+Section~\ref{sec:end} completes the induction and illustrates the cross terms at length six.
+
+\section{Which coefficients can occur?}\label{sec:support}
+
+\subsection{Two ways to cut a word}
+Let $n\ge4$ and $\pi\in\simp_n$. Write $d=d(\pi)$ and $e=e(\pi)$.
+Both are positive, since the identity has an interval of size two.
+Number the maximal increasing runs of $\pi$ from left to right.
+For $1\le v\le n$, let $w_v$ be the number of the run containing the value $v$.
+
+Run lengths alone cannot distinguish $24\mid13$ from $14\mid23$.
+The interval $23$ in the latter gives two equal neighbours in $w=w_1\cdots w_n$.
+
+In general, consecutive values in the same increasing run must be adjacent there.
+Simplicity therefore forbids equal neighbours in $w$.
+Moreover, $w_v>w_{v+1}$ precisely when $v+1$ occurs before $v$ in $\pi$.
+Hence $w$ has $e$ descents and $n-1-e$ ascents.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Runs of $\pi$ & $(d,e)$ & $w$ & Cuts at descents & Cuts at ascents\\
+\midrule
+$24\mid13$ & $(1,2)$ & $2121$ & $2\mid12\mid1$ & $21\mid21$\\
+$3\mid14\mid2$ & $(2,1)$ & $2312$ & $23\mid12$ & $2\mid31\mid2$\\
+\bottomrule
+\end{tabular}
+\caption{Run numbers in increasing order of value. In column four the first piece omits $1$ and the last omits $d+1$. Both have length at most $d$.}
+\label{tab:runs}
+\end{table}
+
+Cutting at descents gives $e+1$ strictly increasing pieces on $[d+1]$.
+The first cannot contain $1$. Otherwise $w_1=1$, so $\pi$ starts with $1$ and its remaining positions form an interval.
+Likewise the last piece cannot contain $d+1$, since $\pi$ would end with $n$.
+These are distinct pieces because $e>0$, as in Table~\ref{tab:runs}.
+The resulting upper bound for the total length is $d+(e-1)(d+1)+d$.
+Cutting at ascents instead gives $n-e$ strictly decreasing pieces, each of length at most $d+1$.
+We have proved
+\begin{equation}\label{eq:raw}
+ (d+1)(e+1)\ge n+2,\qquad (d+1)(n-e)\ge n.
+\end{equation}
+
+Both endpoint restrictions matter. The nonsimple permutation $13524$ has word $12121$, with distinct neighbours but $w_1=1$.
+Its last four entries form an interval. For $24135$ the word is $21212$ and the first four entries form an interval.
+Now $w_1\ne1$ but $w_5=d+1$. In both examples $(d,e)=(1,2)$ and $(d+1)(e+1)=6=n+1$.
+
+\subsection{From permutations to signed coefficients}
+For fixed $n$ set $p=st$, $y=s+t$ and $z=1+st$.
+In the array $[s^dt^e]S_n$, inversion interchanges the two coordinates.
+Complementing all values replaces $(d,e)$ by $(n-1-d,n-1-e)$, since it reverses the inverse word.
+Both operations preserve simplicity.
+Each orbit in $[0,n-1]^2$ has exactly one representative with $d\le e$ and $d+e\le n-1$.
+Indeed, complement a pair above the antidiagonal and sort the result.
+On the antidiagonal complementation just swaps the entries.
+
+Write this representative as $(i,i+j)$ and put $\ell=n-1-2i-j$.
+The product $p^iy^jz^\ell$ has both symmetries, the second because
+$(st)^{n-1}f(1/s,1/t)=f(s,t)$ for this product $f$.
+Its first occupied row is $i$, with just one entry, a $1$ in column $i+j$.
+We can therefore clear all representatives one row at a time, starting with row zero.
+Subtract the current entry at $(i,i+j)$ times the corresponding product.
+No earlier row or other entry of row $i$ changes.
+The final remainder vanishes by symmetry. This gives unique integer coefficients in \eqref{eq:main}, with signs still unrestricted.
+
+This adapts the triangular argument of \citet[Lemma~5]{lin} at weight $n-1$ by clearing the lowest rows first.
+It also works over $\mathbb Q$.
+Assign weights $2,1,1$ to independent variables $p,y,z$.
+For any one weight $n-1$, the substitution
+\begin{equation}\label{eq:eval}
+ \ev\colon (p,y,z)\longmapsto(st,s+t,1+st)
+\end{equation}
+is injective on homogeneous polynomials of that weight. This restriction is essential since $\ev(z-1-p)=0$.
+
+\begin{lemma}\label{lem:supp}
+If $n\ge4$ and $\gamma_{n,i,j}\ne0$, then $i\ge1$ and, with $\ell=n-1-2i-j$,
+\begin{equation}\label{eq:supp}
+ (i+1)(i+j+1)\ge n+2,\qquad (i+1)(i+\ell+1)\ge n.
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $(d,e)=(i,i+j)$, the two products in \eqref{eq:raw} equal those in \eqref{eq:supp}.
+Any entry affected by clearing this position has indices
+\[
+ d=i+a+b,\qquad e=i+j-a+b,\qquad 0\le a\le j,\quad 0\le b\le\ell.
+\]
+Here $a$ counts choices of $s$ in $y^j$ and $b$ counts choices of $st$ in $z^\ell$. We obtain
+\begin{align*}
+ (d+1)(e+1)-(i+1)(i+j+1)&=a(j-a)+b(2i+j+2+b),\\
+ (d+1)(n-e)-(i+1)(i+\ell+1)&=b(\ell-b)+a(2i+\ell+2+a).
+\end{align*}
+Both are nonnegative. Initially \eqref{eq:raw} holds at every occupied position and row zero is empty.
+Clearing any occupied representative preserves these facts, even if its entry is negative.
+Induction over the rows gives the claim.
+\end{proof}
+
+There is a shorter argument once nonnegativity is known at a given length.
+A positive coefficient contributes at least one to the entry $(i,i+j)$, with no cancellation.
+Some simple permutation must then realise that pair, so \eqref{eq:raw} applies directly.
+This argument is available at earlier lengths in an induction.
+The proof above needs no sign assumption.
+
+\section{Passing to the compositional inverse}\label{sec:inv}
+
+We work over $\mathbb Q(s,t)$ with $p=st$, $y=s+t$, $z=1+st$ and $D=z-y=(1-s)(1-t)$.
+Use ordinary formal series
+\[
+ F(v)=\sum_{n\ge1} A_n v^n,\qquad S(x)=\sum_{n\ge4}S_n x^n,\qquad
+ F(H(x))=x .
+\]
+The linear coefficient of $F$ is $1$, so $H$ exists uniquely with zero constant term.
+The lower limit in $S$ separates the simple skeletons of length at least four from the two binary operations below.
+
+\subsection{Removing the two types of cut}
+
+We recall the inverse relation of \citet[Proposition~40]{adin} and give the decomposition that fixes its signs.
+An \emph{inflation} replaces the entries of a skeleton by nonempty blocks.
+Each block occupies consecutive positions and uses consecutive values.
+The order of the blocks in position and in value is prescribed by the skeleton.
+A descent occurs either within a block or at a boundary corresponding to a descent in the skeleton.
+Inversion puts the inverted blocks in value order with the inverse skeleton.
+Both statistics thus add over the skeleton and its blocks.
+
+A nonempty proper prefix of size $k$ gives a \emph{direct cut} if it contains the $k$ smallest values, a \emph{skew cut} if it contains the $k$ largest.
+The prefixes would be nested if both cuts existed, yet each would contain an extreme value absent from the other.
+For each type of cut, the shortest admissible prefix has no further cut of that type and determines the first block uniquely.
+
+Let $I_+$ and $I_-$ count nonempty permutations without a direct cut and without a skew cut, respectively, using the weights of $F$.
+A direct cut contributes no boundary descent in either reading. A skew cut contributes one in each. Therefore
+\[
+ F=I_++I_+F,\qquad F=I_-+pI_-F .
+\]
+
+Consider a permutation of length at least two with neither cut.
+Its maximal proper intervals, including singletons when maximal, partition the positions.
+Indeed, two intersecting maximal intervals would have a union consecutive in positions and values.
+By maximality their union would be the whole permutation and neither would contain the other.
+One interval would be a prefix and its values would form a lower or upper segment, giving a cut.
+Contracting the partition gives a simple skeleton.
+Otherwise a proper interval of at least two entries would join blocks into a larger proper interval.
+A binary skeleton gives a cut, and no simple skeleton has length three.
+
+Conversely, inflate a simple skeleton of length at least four.
+An interval meeting several blocks meets consecutive position ranks and consecutive value ranks of the skeleton.
+It must therefore meet every block.
+Both extreme values of the skeleton occur at interior positions, since an extreme at an end would leave an interval upon deletion.
+The interval consequently contains both extreme blocks in full.
+It contains $1$ and $n$, so it is the entire permutation.
+The blocks are now recoverable as the maximal proper intervals.
+A cut is impossible, since its two sides would each have to lie within a single block.
+
+In order, the four terms count the singleton and permutations with a direct cut, a skew cut or a simple skeleton of length at least four.
+\[
+ F=v+\frac{F^2}{1+F}+\frac{pF^2}{1+pF}+S(F).
+\]
+Setting $v=H(x)$ gives the inverse relation.
+\begin{equation}\label{eq:H}
+ H=R-S,\qquad R=\frac{x}{1+x}+\frac{x}{1+px}-x.
+\end{equation}
+
+\subsection{An equation for the full distribution}
+
+We derive the generating function of \citet{petersen} by counting matrices.
+For $n\ge1$ his polynomial is $pA_n$ by inversion symmetry.
+Dividing by $p$ shifts the two summation indices from $a+1,b+1$ to $a,b$.
+Set $A_0=1$. For every $n\ge0$, expansion at $(0,0)$ gives the following identity in $\mathbb Q[[s,t]]$.
+\begin{equation}\label{eq:grid}
+ \frac{A_n}{D^{n+1}}=\sum_{a,b\ge0}
+ \binom{(a+1)(b+1)+n-1}{n}s^at^b .
+\end{equation}
+The binomial coefficient counts matrices of nonnegative integers with $a+1$ rows, $b+1$ columns and total $n$.
+Put $k$ points in each cell with entry $k$.
+Read by row, then by column within a row, to assign positions.
+Read by column, then by row within a column, to assign values. Use the same order within each cell in both readings.
+
+For a fixed permutation $\pi$, row labels in position order increase weakly, strictly at every descent.
+Column labels in value order increase weakly, strictly at every inverse descent.
+Conversely, the two lists place the point in position $r$ in the row for $r$ and the column for $\pi(r)$.
+Values increase within rows and positions increase within columns, recovering $\pi$.
+
+Removing the forced increases leaves respectively
+$\binom{n+a-d}{n}$ and $\binom{n+b-e}{n}$ choices, with zero choices when labels run out.
+Their generating functions are $s^d/(1-s)^{n+1}$ and $t^e/(1-t)^{n+1}$.
+Multiplying and summing gives \eqref{eq:grid}. For $n=0$ every matrix is zero.
+
+The ratio of successive binomial coefficients on the right of \eqref{eq:grid} is
+$((a+1)(b+1)+n)/(n+1)$.
+Apply $(1+s\partial_s)(1+t\partial_t)+n$ and clear the denominator $D^{n+2}$.
+The multiplier of $A_n$ simplifies to
+\[
+ (1+ns)(1+nt)+nD=(n+1)(1+np).
+\]
+We obtain the following recurrence. For $n\ge1$ it agrees with \citet[Theorem~4]{visontai} after shifting the index to $n+1$ and replacing his enumerator of length $n$ by $pA_n$.
+\begin{equation}\label{eq:Euler}
+\begin{aligned}
+ (n+1)A_{n+1}={}&(n+1)(1+np)A_n+s(1-s)(1+nt)\partial_s A_n\\
+ &+t(1-t)(1+ns)\partial_t A_n+pD\partial_s\partial_t A_n .
+\end{aligned}
+\end{equation}
+Multiply by $v^n$ and sum from $n=0$. In particular,
+$\sum_{n\ge0}n(n+1)A_nv^n=v^2F_{vv}+2vF_v$. We obtain
+\begin{equation}\label{eq:F}
+\begin{aligned}
+ F_v={}&1+F+(1+2p)vF_v+s(1-s)F_s+t(1-t)F_t\\
+ &+p\big[v^2F_{vv}+v(1-s)F_{vs}+v(1-t)F_{vt}+DF_{st}\big].
+\end{aligned}
+\end{equation}
+
+\subsection{A total derivative}
+
+The four second derivatives in \eqref{eq:F} can be combined before taking coefficients.
+Subscripts denote partial derivatives and primes denote $x$-derivatives. Differentiate $F$ with $v$ fixed for parameter derivatives, and substitute $v=H(x)$ afterwards.
+From $F(H(x),s,t)=x$ we get, at this substitution,
+\begin{align*}
+ F_v&=1/H',& F_u&=-H_u/H' \quad(u=s,t),\\
+ F_{vv}&=-H''/(H')^3,&
+ F_{vu}&=-H_u'/(H')^2+H_uH''/(H')^3 .
+\end{align*}
+The last identity follows by differentiating $F_u(H)$ in $x$ and dividing by $H'$.
+Differentiating $F_s(H)$ in $t$ instead gives $F_{st}(H)+F_{vs}(H)H_t$. Hence
+\[
+ F_{st}(H)=-\frac{H_{st}}{H'}+
+ \frac{H_s'H_t+H_t'H_s}{(H')^2}-\frac{H_sH_tH''}{(H')^3}.
+\]
+All denominators are units since $H'(0)=1$.
+
+For labels $u=s,t$ set $M_u=(1-u)H_u-H$.
+Multiply \eqref{eq:F} by $H'$ at $v=H$.
+The coefficient of $-pH''/(H')^2$ is
+\[
+ H^2-H\big((1-s)H_s+(1-t)H_t\big)+DH_sH_t=M_sM_t .
+\]
+The terms containing $H_s'$ and $H_t'$ contribute
+\[
+ \frac{p}{H'}\big((1-s)H_s'M_t+(1-t)H_t'M_s\big)
+ =\frac{p}{H'}(M_sM_t)'+p(M_s+M_t).
+\]
+Together the derivative terms give $(pM_sM_t/H')'$.
+The remaining first-order terms simplify by
+\[
+ (1+2p)H-s(1-s)H_s-t(1-t)H_t+p(M_s+M_t)=H-D(sH_s+tH_t).
+\]
+With $(1+x)H'$ and $-pDH_{st}$ included, the transformed equation becomes
+\begin{equation}\label{eq:total}
+ 1=((1+x)H)'-D(sH_s+tH_t+pH_{st})+
+ \left(\frac{pM_sM_t}{H'}\right)'.
+\end{equation}
+
+Define $L_u=x\partial_x-1+(1-u)\partial_u$. This choice gives $L_u x=0$ and $M_u=L_uH-xH'$.
+In particular,
+\[
+ \frac{M_sM_t}{H'}=\frac{(L_sH)(L_tH)}{H'}-x(L_s+L_t)H+x^2H'.
+\]
+Integrate \eqref{eq:total} from zero to $x$. The constant vanishes since $H(0)=M_s(0)=M_t(0)=0$.
+Besides $x$, the terms linear in $H$ on the right are
+\[
+ -xH+px(L_s+L_t)H-px^2H'+D\int_0^x (sH_s+tH_t+pH_{st})(v)\,\dd v,
+\]
+where $v$ replaces $x$ in the integrand. On $x^nf(s,t)$ this expression equals $x^{n+1}B_nf$, where
+\begin{equation}\label{eq:B}
+ B_nf=((n-2)p-1)f+p\big((1-s)f_s+(1-t)f_t\big)
+ +\frac{D}{n+1}(sf_s+tf_t+pf_{st}).
+\end{equation}
+Indeed, the two $L$ operators supply $2(n-1)pf$ and the derivative subtracts $npf$.
+Writing $\B(x^nf)=x^{n+1}B_nf$ and extending term by term, we have
+\begin{equation}\label{eq:inv}
+ H=x+\B H-p\frac{(L_sH)(L_tH)}{H'}.
+\end{equation}
+
+Compare $B_n$ with the operator sending $A_n$ to $A_{n+1}$ in \eqref{eq:Euler}.
+All derivative coefficients agree. For example,
+$p(1-s)+Ds/(n+1)=s(1-s)(1+nt)/(n+1)$.
+The undifferentiated coefficient decreases by
+\[
+ (1+np)-((n-2)p-1)=2z .
+\]
+
+\section{The linear term}\label{sec:linear}
+
+Let $f=p^iy^jz^\ell$ with $2i+j+\ell=n-1$, and put $I=i+1$.
+We adapt the recurrence of \citet{visontai} in the form of \citet[Lemma~3]{lin} to $B_n$, keeping $p=st$, $y=s+t$ and $z=1+st$.
+
+\begin{lemma}\label{lem:linear}
+With terms of zero prefactor omitted before division, we have
+\begin{equation}\label{eq:action}
+\begin{aligned}
+ (n+1)B_nf={}&\big[I(I+j)-n-2\big]zf+\big[I(I+\ell)-n\big]yf\\
+ &+j(j-1)pz\,f/y^2+j(2n+3-j)p\,f/y\\
+ &+\ell(\ell-1)py\,f/z^2+\ell(2n+3-\ell)p\,f/z .
+\end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Divide by $f$ in $\mathbb Q(s,t)$. The product rule gives
+\[
+ \frac{f_s}{f}=\frac{i}{s}+\frac{j}{y}+\frac{\ell t}{z},\qquad
+ \frac{f_t}{f}=\frac{i}{t}+\frac{j}{y}+\frac{\ell s}{z},\qquad
+ \frac{f_{st}}{f}=\frac{f_sf_t}{f^2}-\frac{j}{y^2}+\frac{\ell}{z^2}.
+\]
+For the two groups of derivatives in \eqref{eq:B}, we obtain
+\begin{align*}
+ \frac{p((1-s)f_s+(1-t)f_t)}{f}
+ &=i(y-2p)+jp\frac{2-y}{y}+\ell p\frac{y-2p}{z},\\
+ \frac{sf_s+tf_t+pf_{st}}{f}
+ &=I(I+j)-1+\ell(2i+j+3)\frac{p}{z}
+ +j(j-1)\frac{p}{y^2}+\ell(\ell-1)\frac{p^2}{z^2}.
+\end{align*}
+Replacing $p^2/z^2$ by $p/z-p/z^2$ makes the coefficient of $p/z$ in the second line
+$\ell(2i+j+\ell+2)=\ell(n+1)$.
+After multiplication by $D$, this term combines with the last term of the first line via $y-2p+D=2-z$.
+The terms in $p$ without a denominator then have multiplier
+$n-2-2i-j-\ell=-1$ in $B_nf/f$. We get
+\begin{align*}
+ \frac{(n+1)B_nf}{f}
+ ={}&(n+1)(-z+iy)+D\big[I(I+j)-1\big]\\
+ &+2(n+1)p\left(\frac{j}{y}+\frac{\ell}{z}\right)
+ +pD\left(\frac{j(j-1)}{y^2}-\frac{\ell(\ell-1)}{z^2}\right).
+\end{align*}
+Expand $D=z-y$. The coefficient of $z$ in the first line is $I(I+j)-n-2$.
+That of $y$ is $(n+1)i-I(I+j)+1=I(I+\ell)-n$.
+Collecting the two terms with denominator $y$ gives $j(2n+3-j)p/y$.
+The terms with denominator $z$ combine in the same way, proving \eqref{eq:action}.
+\end{proof}
+
+For $n\ge4$, Lemma~\ref{lem:supp} makes both multipliers in the first line of
+\eqref{eq:action} nonnegative on the support of $S_n$.
+In the scaled operator, the loss of $2(n+1)zf$ changes $I(I+j)+n$ to $I(I+j)-n-2$.
+Each endpoint restriction supplies one of the two extra units.
+The two nonsimple examples in Section~\ref{sec:support} would give $I=2$, $j=1$, $n=5$ and hence $6-7=-1$.
+The multiplier of $yf$ retains Lin's threshold $I(I+\ell)\ge n$.
+The other multipliers are nonnegative since $0\le j,\ell\le n-1$.
+Every surviving product has weight $n$.
+Thus a nonnegative expansion for $S_n$ gives one over $\mathbb Q$ for $B_nS_n$ at the next weight.
+For example, $f=py$ has $(n,i,j,\ell)=(4,1,1,0)$.
+The first line vanishes, leaving $5B_4(py)=10p^2$.
+
+\section{The nonlinear term}\label{sec:quot}
+
+Substitute $H=R-S$ from \eqref{eq:H} into \eqref{eq:inv}. This yields
+\begin{equation}\label{eq:Sraw}
+ S=\B S+(R-x-\B R)
+ +p\frac{(L_sR-L_sS)(L_tR-L_tS)}{R'-S'}.
+\end{equation}
+The correction $R-x-\B R$ has a negative term in degree four.
+We combine it with the fraction before expanding the denominator.
+
+\subsection{The rational correction}
+
+Keep $p=st$, $y=s+t$ and $z=1+st$ for now. Set
+\[
+ a=(1+x)^{-2},\qquad b=(1+px)^{-2},\qquad
+ A=(1+x)(1+px)=1+zx+px^2 .
+\]
+Here $A$ without a subscript is an auxiliary polynomial. Direct differentiation gives
+\[
+ R'=a+b-1,\qquad L_sR=-x^2(a+tb),\qquad L_tR=-x^2(a+sb).
+\]
+For instance, $xR'-R=-x^2(a+pb)$ and $(1-s)R_s=-x^2(t-p)b$.
+We also have
+\begin{equation}\label{eq:correction}
+ R-x-\B R=-px^4(a+pb).
+\end{equation}
+To check this identity, $[x]R=1$ and $B_1(1)=-z=[x^2]R$ account for the first two degrees.
+For $n\ge2$ the coefficient $[x^n]R$ equals $(-1)^{n-1}(1+p^{n-1})$.
+Equation~\eqref{eq:B} gives
+\[
+ B_n(1)=-1+(n-2)p,\qquad B_n(p^{n-1})=-p^n+(n-2)p^{n-1}.
+\]
+Subtracting gives $(-1)^n(n-2)(p+p^{n-1})$ at $x^{n+1}$, as does the right side of \eqref{eq:correction}.
+
+Multiply the numerator and denominator in \eqref{eq:Sraw} by $A^2$ and write
+\[
+ C=A^2R'=1-4px^2-2pzx^3-p^2x^4.
+\]
+The denominator becomes $C-A^2S'$. Put \eqref{eq:correction} over that denominator too.
+After removing $px^4$, the part of the numerator free of $S$ and its derivatives is
+\begin{align*}
+ A^2\big[(a+tb)(a+sb)-(a+pb)(a+b-1)\big]
+ &=A^2(a+pb-Dab)\\
+ &=(z+4px+pzx^2)-D\\
+ &=y+4px+pzx^2.
+\end{align*}
+Indeed $A^2ab=1$ and $A^2(a+pb)=(1+px)^2+p(1+x)^2$.
+The product of the correction with $-A^2S'$ supplies the positive term
+$px^4(z+4px+pzx^2)S'$.
+
+\subsection{Differentiating before substitution}
+
+We now work in $\mathbb Q[p,y,z][[x]]$ with independent $p,y,z$.
+Use the evaluation \eqref{eq:eval} coefficient by coefficient, fixing $x$.
+When $s,t$ appear alongside $p,y,z$, evaluation fixes $s,t$ as well.
+Let
+\[
+ G=\sum_{n\ge4}x^n\!\!\sum_{\substack{i,j,\ell\ge0\\2i+j+\ell=n-1}}
+ \gamma_{n,i,j}p^iy^jz^\ell,\qquad P=G_p,\qquad T=G_y+G_z .
+\]
+Here $G$ is defined by the signed coefficients of Section~\ref{sec:support}.
+We know $\ev(G)=S$ and $\ev(G')=S'$.
+We take the derivatives defining $P,T$ in the independent variables.
+
+Weighted homogeneity gives $xG'-G=2pG_p+yG_y+zG_z$.
+The chain rule gives $S_s=\ev(tG_p+G_y+tG_z)$.
+In $L_sS$, the coefficients of $G_y$ and $G_z$ become $s+t+1-s$ and $1+st+(1-s)t$.
+Both equal $1+t$. The coefficient of $G_p$ becomes $2st+(1-s)t=t(1+s)$.
+Thus
+\begin{align*}
+ L_sS&=\ev\big(t(1+s)P+(1+t)T\big),\\
+ L_tS&=\ev\big(s(1+t)P+(1+s)T\big).
+\end{align*}
+In the product the coefficient of $PT$ is $t(1+s)^2+s(1+t)^2=\ev(yz+4p)$.
+Since $(1+s)(1+t)=\ev(z+y)$, the whole product is $\ev(Q)$ with
+\begin{equation}\label{eq:Q}
+ Q=p(z+y)P^2+(yz+4p)PT+(z+y)T^2.
+\end{equation}
+
+Each cross term in \eqref{eq:Sraw} contains one of $L_sR,L_tR$. The sign in $-x^2$ cancels the sign of the $S$ term.
+After removing $px^2$ from the numerator, their sum is
+\[
+ (1+stx)^2(L_s+L_t)S+(1+x)^2(sL_s+tL_t)S .
+\]
+Inserting the last two derivative formulas gives $\ev(K_1P+K_2T)$.
+Before arranging terms by weight, the coefficients of $P$ and $T$ can be read as the evaluations of
+\begin{align*}
+ &(y+2p)(1+px)^2+p(2+y)(1+x)^2,\\
+ &(2+y)(1+px)^2+(y+2p)(1+x)^2.
+\end{align*}
+To apply injectivity later we need a single weight at each power of $x$.
+For example the second quadratic coefficient is $2p(1+p)+y(1+p^2)$.
+Since $1+p^2=(1+p)^2-2p$, it agrees after evaluation with $2pz+yz^2-2py$.
+We make the same change in the first coefficient.
+The following representatives agree with the two expressions above only after applying $\ev$.
+\begin{equation}\label{eq:K}
+\begin{aligned}
+ K_1&=yz+4p+4p(y+z)x+p(2z^2+yz-4p)x^2,\\
+ K_2&=2(z+y)+2(4p+yz)x+(2pz+yz^2-2py)x^2.
+\end{aligned}
+\end{equation}
+
+Use $A=1+zx+px^2$ and $C=1-4px^2-2pzx^3-p^2x^4$ in the independent variables.
+The four contributions now give
+\begin{equation}\label{eq:master}
+\begin{aligned}
+ S&=\B S+\ev\left(\frac{N}{C-A^2G'}\right),\\
+ N&=px^4(y+4px+pzx^2)+px^4(z+4px+pzx^2)G'\\
+ &\quad+px^2(K_1P+K_2T)+pA^2Q .
+\end{aligned}
+\end{equation}
+Here $\B$ acts in $s,t$. Since $[x^4]G=py$, the four terms of $N$ start in the degrees shown below.
+\[
+\begin{array}{c|cccc}
+\text{Source}&\text{Rational part}&\text{Term in }G'&\text{Cross terms}&pA^2Q\\ \hline
+\text{Lowest degree in }x&4&7&6&8
+\end{array}
+\]
+
+\subsection{Why the common denominator matters}
+
+Consider the two negative terms $-4p^2x^2$ and $-2pyx^2$ in \eqref{eq:K}.
+For $h=1,2$ put $k_h=K_h(0)$, so $k_1=yz+4p$ and $k_2=2(z+y)$.
+Extract the constant term of the quotient by writing
+\[
+ \frac{K_h}{C}=k_h+\frac{K_h-k_h C}{C}.
+\]
+The coefficient of $x^2$ in the new numerator gains $4pk_h$.
+For $h=1$ the coefficient of $p^2$ becomes $-4+16=12$.
+For $h=2$ that of $py$ becomes $-2+8=6$.
+In full,
+\begin{equation}\label{eq:rem}
+\begin{aligned}
+ K_1-k_1C&=4p(y+z)x+(2pz^2+5pyz+12p^2)x^2+k_1(2pzx^3+p^2x^4),\\
+ K_2-k_2C&=2(4p+yz)x+(10pz+yz^2+6py)x^2+k_2(2pzx^3+p^2x^4).
+\end{aligned}
+\end{equation}
+All coefficients are nonnegative. The same holds for $1/C$ by the geometric expansion in $1-C$.
+We can therefore use $K_1/C$ and $K_2/C$ as nonnegative series in the first factor of the expansion
+\begin{equation}\label{eq:geom}
+ \frac{N}{C-A^2G'}=\frac NC\sum_{q\ge0}
+ \left(\frac{A^2G'}C\right)^q .
+\end{equation}
+Since $G'$ and $S'$ start in degree three, the summand indexed by $q$, including $N/C$, has order at least $4+3q$.
+Only finitely many summands contribute to each coefficient.
+
+\section{Induction on the length}\label{sec:end}
+
+\begin{proof}[of Theorem~\ref{thm:main}]
+The first four lengths were settled in the introduction.
+Let $n\ge5$ and assume nonnegativity through length $n-1$.
+We first show that \eqref{eq:master} determines $S_n$ from these earlier coefficients, despite the occurrence of $G'$ in the denominator.
+
+On the right of \eqref{eq:master} only, truncate $S$ and $G$ through degree $n-1$ before differentiating.
+The coefficient of $x^n$ in $\B S$ still equals $B_{n-1}S_{n-1}$.
+The changes in $P,T$ have order at least $n$ in $x$, and that in $G'$ has order at least $n-1$.
+In $N$ the cross terms carry $x^2$ and the derivative carries $x^4$, so changes start no earlier than degrees $n+2$ and $n+3$, respectively.
+In $Q$ each changed factor multiplies one of order at least four, giving order at least $n+4$.
+In \eqref{eq:geom} every change in the geometric sum multiplies $N/C$, of order four.
+Its effect therefore starts no earlier than degree $(n-1)+4=n+3$.
+None of the discarded terms affects degree $n$.
+
+For the truncated series, $P,T,G'$ have nonnegative coefficients by induction.
+Equation~\eqref{eq:Q} gives the same property for $Q$.
+Use \eqref{eq:rem} for the two quotients in $N/C$ and \eqref{eq:geom} for the remaining factors.
+The resulting coefficient of $x^n$ is a nonnegative rational combination of monomials in $p,y,z$.
+Lemma~\ref{lem:linear} and \eqref{eq:supp} give such a representative for the linear term as well.
+
+It remains to justify that the sum of these polynomials equals $[x^n]G$ before evaluation.
+Assign a monomial $x^mp^iy^jz^\ell$ the integer $2i+j+\ell-m$.
+This integer adds under products. For example, it is $-1$ on $G$, so differentiation in $p$ gives $-3$ and differentiation in $x$ gives $0$.
+Equations \eqref{eq:Q}, \eqref{eq:K} and \eqref{eq:master} give the following values on all nonzero terms.
+\[
+ \begin{array}{c|rrrrrrrr}
+ \text{Series}&A,\ C,\ 1/C,\ G'&P&T&K_1&K_2&Q&N&A^2G'/C\\ \hline
+ 2i+j+\ell-m&0&-3&-2&2&1&-3&-1&0
+ \end{array}
+\]
+In particular \eqref{eq:geom} has value $-1$, so its coefficient of $x^n$ has weight $n-1$.
+The linear term has that weight by \eqref{eq:action}.
+Their sum and $[x^n]G$ have the same evaluation by \eqref{eq:master}.
+Injectivity at this weight, proved in Section~\ref{sec:support}, identifies the two polynomials.
+The nonnegative rational coefficients therefore equal the integers from row elimination.
+This proves nonnegativity and uniqueness on the stated triangle.
+\end{proof}
+
+\subsection{The first cross terms}
+
+We track the three contributions at length six using homogeneous representatives.
+Since $1/C=1+4px^2+O(x^3)$, the nonlinear term begins with $pyx^4+4p^2x^5$.
+The linear contribution in degree five is $B_4(py)=2p^2$, giving $S_5=6p^2$.
+In degree six the linear term follows from \eqref{eq:action} at $(n,i,j,\ell)=(5,2,0,0)$.
+Here $9-7=2$ and $9-5=4$ are the two multipliers, and $6$ cancels $n+1$.
+
+For the cross terms, $[x^4]G=py$ gives $[x^4]P=y$ and $[x^4]T=p$.
+Their prefactor $px^2$ leaves room only for the constant terms of $K_1/C$ and $K_2/C$.
+Hence their contribution is
+\[
+ p(k_1y+k_2p)=p\big((yz+4p)y+2(z+y)p\big)=py^2z+2p^2z+6p^2y.
+\]
+The part independent of $G$ contains $p^2zx^6$ directly and another term from $pyx^4$ times $4px^2$ in $1/C$.
+The terms involving $G'$ and $Q$ enter no earlier than degrees seven and eight, respectively.
+
+\begin{table}[!ht]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Contribution to $S_6$ & $py^2z$ & $p^2z$ & $p^2y$\\
+\midrule
+$B_5(6p^2)$ & 0&2&4\\
+$[x^6]\,px^4(y+4px+pzx^2)/C$ & 0&1&4\\
+$p(k_1y+k_2p)$ & 1&2&6\\
+\midrule
+Total & 1&5&14\\
+\bottomrule
+\end{tabular}
+\caption{Coefficients at length six. Only the cross terms supply $py^2z$.}
+\label{tab:six}
+\end{table}
+
+Table~\ref{tab:six} recovers $S_6=py^2z+5p^2z+14p^2y$, as in \citet[p.~11]{adin}.
+For example, at $(s,t)=(2,3)$ we have $(p,y,z)=(6,5,7)$ and
+$S_6(2,3)=1050+1260+2520=4830$.
+This example uses only the constant terms of $K_1/C$ and $K_2/C$.
+The quadratic terms of \eqref{eq:K} first enter in degree $2+2+4=8$.
+The three summands come from the prefactor $x^2$, the quadratic term and $P$ or $T$.
+Here we compare only the quadratic terms of the two multipliers paired with the leading terms of $P$ and $T$. After division by $C$, \eqref{eq:rem} makes both contributions coefficientwise nonnegative.
+
+\section*{Earlier version and formal proof}
+Our earlier preprint \citep{zuo} also gave a labelling of simple permutations.
+That construction uses nonnegativity to guarantee a match for each label. We omit it here.
+
+In the \href{https://github.com/AlexZander-666/simple-permutation-gamma/tree/8f24457bf6597119388571d3552ae8783dbb821c/formal}{archived Lean formalisation},
+\texttt{SimpleTwoSided.simple\_two\_sided} proves existence in the polynomial semiring over the natural numbers.
+The formal proof numbers positions and values from zero.
+Adding one to both labels preserves descents and translates half-open blocks into the intervals used here.
+The coefficient function takes all pairs of natural numbers as arguments.
+The sum uses only $2i+j\le n-1$, the domain of uniqueness in \texttt{SimpleTwoSided.Basis.unique}.
+
+The two proofs obtain the support bounds at different stages.
+Lemma~\ref{lem:supp} uses signed elimination.
+In the Lean induction, each smaller length already has a nonnegative rational representation.
+Triangular elimination recovers natural coefficients at that length.
+The declaration \texttt{Bridge.witness} then gives a simple permutation at each occupied pivot, as explained after Lemma~\ref{lem:supp}.
+
+The written proof uses the geometric expansion \eqref{eq:geom} in independent variables.
+The formal proof clears the denominator and works directly in $s,t$.
+It removes the two constant contributions associated with $k_1,k_2$ from $S-\B S$.
+The declaration \texttt{Formal.all\_coeff} treats the resulting remainder, $S-\B S$ and $S$ together by induction on degree.
+Both declaration names are relative to the namespace \texttt{SimpleTwoSided}.
+
+The \href{https://github.com/AlexZander-666/simple-permutation-gamma/blob/23fff8dd2d0d5ab0f48fa669e6738cec3ce91c13/evidence/run.json}{verification record}
+identifies the source revision and the build and kernel logs.
+With the specified dependencies available, the command \texttt{bash reproduce.sh} at the source root rebuilds the formal proof.
+
+\section*{Author contributions}
+Bowen Zuo developed the approach in discussions with GPT and directed the investigation.
+Xiaojuan Luo supervised the overall research direction and is the corresponding author.
+
+\begin{thebibliography}{6}
+\bibitem[Adin et~al.(2018)Adin, Bagno, Eisenberg, Reches, and Sigron]{adin}
+R.~M. Adin, E. Bagno, E. Eisenberg, S. Reches, and M. Sigron.
+On two-sided gamma-positivity for simple permutations.
+\emph{Electron. J. Combin.}, 25(2):\href{https://doi.org/10.37236/7472}{\#P2.38}, 2018.
+\href{https://arxiv.org/abs/1711.06511v2}{arXiv:1711.06511v2}.
+
+\bibitem[Bagno et~al.(2023)Bagno, Eisenberg, Reches, and Sigron]{block}
+E. Bagno, E. Eisenberg, S. Reches, and M. Sigron.
+Blockwise simple permutations. Preprint,
+\href{https://arxiv.org/abs/2303.13115v1}{arXiv:2303.13115v1}, 2023.
+
+\bibitem[Lin(2016)]{lin}
+Z. Lin. Proof of Gessel's $\gamma$-positivity conjecture.
+\emph{Electron. J. Combin.}, 23(3):\href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v23i3p15}{\#P3.15}, 2016.
+
+\bibitem[Petersen(2013)]{petersen}
+T.~K. Petersen. Two-sided Eulerian numbers via balls in boxes.
+\emph{Math. Mag.}, 86(3):\href{https://doi.org/10.4169/math.mag.86.3.159}{159--176}, 2013.
+
+\bibitem[Visontai(2013)]{visontai}
+M. Visontai. Some remarks on the joint distribution of descents and inverse descents.
+\emph{Electron. J. Combin.}, 20(1):\href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v20i1p52}{\#P52}, 2013.
+
+\bibitem[Zuo and Luo(2026)]{zuo}
+B. Zuo and X. Luo. Two-sided $\gamma$-positivity of the descent polynomial of simple permutations.
+Preprint and formal proof, version 1.0.0, Zenodo, 2026.
+\href{https://doi.org/10.5281/zenodo.25659480}{doi:10.5281/zenodo.25659480}.
+\end{thebibliography}
+
+\section*{AI Disclosure}
+Bowen Zuo provided the ideas, chose the methods and made the research decisions.
+OpenAI GPT tools assisted with deriving and checking the support inequalities and the inverse recurrence.
+They also assisted with writing the enumeration and Lean code and running the formal checks.
+OpenAI Codex (GPT-6.3 Astra) drafted and edited the English text throughout this version.
+It reworked the proof in Sections~\ref{sec:support}--\ref{sec:end}, checked identities and examples with SymPy, and prepared the typeset manuscript.
+Codex also assisted with reviewing the proof and comparing it with the archived Lean sources.
+\end{document}

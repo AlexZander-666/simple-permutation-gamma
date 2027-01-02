@@ -1,0 +1,21 @@
+{
+  "additional_direct_imports": {
+    "Mathlib.Data.Nat.Choose.Sum": "Cells",
+    "Mathlib.RingTheory.MvPolynomial.EulerIdentity": "G21Deriv",
+    "Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous": "Weighted",
+    "Mathlib.RingTheory.PowerSeries.Order": "G21NBase"
+  },
+  "archived_explicit_imports": 39,
+  "prior_71": {
+    "audit_external_modules": 4309,
+    "direct_import_already_transitive": "Mathlib.RingTheory.PowerSeries.Order",
+    "direct_imports_except_Init": 42,
+    "identical_external_file_entries": 12927,
+    "identical_project_objects": 71,
+    "main_closure_identical": true,
+    "main_closure_sha256": "6ecd34fc9ef499542087eec09fc372c7d5fafc0eef76fe3b610acf39c359f98a",
+    "reference_audit_manifest": "b5fd79ba29e624a7201fba5bb8a56386ff93b15c9dc9e5b952c52cb8671b6258",
+    "reference_build_manifest": "b6b834423d90e5d904434d649229e75c1bbb6b15cb3e22b3e6cb48c44ee3d811"
+  },
+  "unchanged_pinned_packages": 9
+}

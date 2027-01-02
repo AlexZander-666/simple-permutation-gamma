@@ -1,0 +1,8 @@
+TOOL/lib/lean/Init.olean
+TOOL/lib/lean/Init.olean
+OBJECTS/Claim.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Fin/Tuple/Sort.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Sym/Card.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Multiset/Sort.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Order/Fin/Basic.olean

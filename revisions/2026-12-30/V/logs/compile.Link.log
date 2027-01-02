@@ -1,0 +1,7 @@
+'SimpleTwoSided.G21.intExpansion_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.integer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.integer_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.signedLift_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.identify_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.identify_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.gammaZ_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

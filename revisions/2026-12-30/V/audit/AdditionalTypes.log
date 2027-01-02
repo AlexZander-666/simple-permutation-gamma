@@ -1,0 +1,721 @@
+SimpleTwoSided.G21K.c₁ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.c₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.c₂ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.c₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.b₁ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.b₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.b₂ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.b₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.d₁ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.d₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.d₂ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.d₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.r₁ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.r₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.r₂ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.r₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.shape₁ : Eq.{1} SimpleTwoSided.G21F.kk₁
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.c₁
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0))
+          (HAdd.hAdd.{0, 0, 0} (SimpleTwoSided.G21F.var3 1) (SimpleTwoSided.G21F.var3 2)))
+        PowerSeries.X.{0}))
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.b₁ (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 2)))
+'SimpleTwoSided.G21K.shape₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.shape₂ : Eq.{1} SimpleTwoSided.G21F.kk₂
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.c₂
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} 2
+          (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0))
+            (HMul.hMul.{0, 0, 0} (SimpleTwoSided.G21F.var3 1) (SimpleTwoSided.G21F.var3 2))))
+        PowerSeries.X.{0}))
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.b₂ (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 2)))
+'SimpleTwoSided.G21K.shape₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.remainder₁ : Eq.{1}
+  (HSub.hSub.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.c₁ SimpleTwoSided.G21F.cc))
+  SimpleTwoSided.G21K.r₁
+'SimpleTwoSided.G21K.remainder₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.remainder₂ : Eq.{1}
+  (HSub.hSub.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.c₂ SimpleTwoSided.G21F.cc))
+  SimpleTwoSided.G21K.r₂
+'SimpleTwoSided.G21K.remainder₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.grade_c₁ : SimpleTwoSided.G21F.Grade 2 SimpleTwoSided.G21K.c₁
+'SimpleTwoSided.G21K.grade_c₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.grade_c₂ : SimpleTwoSided.G21F.Grade 1 SimpleTwoSided.G21K.c₂
+'SimpleTwoSided.G21K.grade_c₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.ev_c₁ : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21K.c₁) SimpleTwoSided.Formal.k1
+'SimpleTwoSided.G21K.ev_c₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.ev_c₂ : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21K.c₂) SimpleTwoSided.Formal.k2
+'SimpleTwoSided.G21K.ev_c₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.ev_r₁ : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21K.r₁) SimpleTwoSided.Formal.rem1
+'SimpleTwoSided.G21K.ev_r₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.ev_r₂ : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21K.r₂) SimpleTwoSided.Formal.rem2
+'SimpleTwoSided.G21K.ev_r₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.rem₁_nonneg : ∀ (n : ℕ),
+  SimpleTwoSided.G21F.Nonneg3 ((PowerSeries.coeff.{0} n) SimpleTwoSided.G21K.r₁)
+'SimpleTwoSided.G21K.rem₁_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.rem₂_nonneg : ∀ (n : ℕ),
+  SimpleTwoSided.G21F.Nonneg3 ((PowerSeries.coeff.{0} n) SimpleTwoSided.G21K.r₂)
+'SimpleTwoSided.G21K.rem₂_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.inv_nonneg : ∀ (n : ℕ),
+  SimpleTwoSided.G21F.Nonneg3 ((PowerSeries.coeff.{0} n) (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))
+'SimpleTwoSided.G21K.inv_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div₁_nonneg : ∀ (n : ℕ),
+  SimpleTwoSided.G21F.Nonneg3
+    ((PowerSeries.coeff.{0} n)
+      (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+'SimpleTwoSided.G21K.div₁_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div₂_nonneg : ∀ (n : ℕ),
+  SimpleTwoSided.G21F.Nonneg3
+    ((PowerSeries.coeff.{0} n)
+      (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+'SimpleTwoSided.G21K.div₂_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.split_div : ∀ {K c r : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (HSub.hSub.{0, 0, 0} K (HMul.hMul.{0, 0, 0} c SimpleTwoSided.G21F.cc)) r →
+    Eq.{1} (HMul.hMul.{0, 0, 0} K (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))
+      (HAdd.hAdd.{0, 0, 0} c (HMul.hMul.{0, 0, 0} r (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+'SimpleTwoSided.G21K.split_div' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div₁ : Eq.{1}
+  (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))
+  (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.c₁
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.r₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+'SimpleTwoSided.G21K.div₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div₂ : Eq.{1}
+  (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))
+  (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.c₂
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21K.r₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+'SimpleTwoSided.G21K.div₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.repair₁ : Eq.{1}
+  (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.b₁
+    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0)) SimpleTwoSided.G21K.c₁))
+  SimpleTwoSided.G21K.d₁
+'SimpleTwoSided.G21K.repair₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.repair₂ : Eq.{1}
+  (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.b₂
+    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0)) SimpleTwoSided.G21K.c₂))
+  SimpleTwoSided.G21K.d₂
+'SimpleTwoSided.G21K.repair₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.Lead : ℕ → SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21.T → Prop
+'SimpleTwoSided.G21K.Lead' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.strip : ∀ (n : ℕ) (u : SimpleTwoSided.G21F.Tri),
+  Eq.{1} ((PowerSeries.coeff.{0} n) (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} n) u))
+    (PowerSeries.constantCoeff.{0} u)
+'SimpleTwoSided.G21K.strip' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.factor : ∀ {n : ℕ} {F : SimpleTwoSided.G21F.Tri} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21K.Lead n F a →
+    ∃ u,
+      Eq.{1} F (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} n) u) ∧
+        Eq.{1} (PowerSeries.constantCoeff.{0} u) a
+'SimpleTwoSided.G21K.factor' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.of_factor : ∀ (n : ℕ) (u : SimpleTwoSided.G21F.Tri),
+  SimpleTwoSided.G21K.Lead n (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} n) u)
+    (PowerSeries.constantCoeff.{0} u)
+'SimpleTwoSided.G21K.of_factor' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.fourth : Eq.{1} ((PowerSeries.coeff.{0} 4) SimpleTwoSided.G21F.G)
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21K.fourth' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.low_part : ∀ (i : Fin 3) (k : ℕ),
+  LT.lt.{0} k 4 → Eq.{1} ((PowerSeries.coeff.{0} k) (SimpleTwoSided.G21F.part i SimpleTwoSided.G21F.G)) 0
+'SimpleTwoSided.G21K.low_part' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.leadP : SimpleTwoSided.G21K.Lead 4 (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G)
+  (MvPolynomial.X.{0, 0} 1)
+'SimpleTwoSided.G21K.leadP' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.leadT : SimpleTwoSided.G21K.Lead 4 (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G)
+  (MvPolynomial.X.{0, 0} 0)
+'SimpleTwoSided.G21K.leadT' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.cross₂ : SimpleTwoSided.G21F.Tri →
+  SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.cross₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.cross_factor : ∀ (b u I : SimpleTwoSided.G21F.Tri),
+  Eq.{1} (SimpleTwoSided.G21K.cross₂ b (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 4) u) I)
+    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 8)
+      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (SimpleTwoSided.G21F.var3 0) b) u) I))
+'SimpleTwoSided.G21K.cross_factor' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.cross_lead : ∀ (b : SimpleTwoSided.G21F.Tri) {D I : SimpleTwoSided.G21F.Tri}
+  {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21K.Lead 4 D a →
+    Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+      SimpleTwoSided.G21K.Lead 8 (SimpleTwoSided.G21K.cross₂ b D I)
+        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (PowerSeries.constantCoeff.{0} b)) a)
+'SimpleTwoSided.G21K.cross_lead' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.inv_one_at_zero : ∀ (F : SimpleTwoSided.G21F.Tri),
+  Eq.{1} (PowerSeries.constantCoeff.{0} (PowerSeries.invOfUnit.{0} F 1)) 1
+'SimpleTwoSided.G21K.inv_one_at_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.at₀₁ : Eq.{1} (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21F.kk₁)
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.c₁)
+'SimpleTwoSided.G21K.at₀₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.at₀₂ : Eq.{1} (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21F.kk₂)
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.c₂)
+'SimpleTwoSided.G21K.at₀₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.at₂₁ : Eq.{1} ((PowerSeries.coeff.{0} 2) SimpleTwoSided.G21F.kk₁)
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.b₁)
+'SimpleTwoSided.G21K.at₂₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.at₂₂ : Eq.{1} ((PowerSeries.coeff.{0} 2) SimpleTwoSided.G21F.kk₂)
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.b₂)
+'SimpleTwoSided.G21K.at₂₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.cc_row₂ : ∀ (F : SimpleTwoSided.G21F.Tri),
+  Eq.{1} ((PowerSeries.coeff.{0} 2) (HMul.hMul.{0, 0, 0} F SimpleTwoSided.G21F.cc))
+    (HSub.hSub.{0, 0, 0} ((PowerSeries.coeff.{0} 2) F)
+      (PowerSeries.constantCoeff.{0} (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0)) F)))
+'SimpleTwoSided.G21K.cc_row₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.div_row₂ : ∀ {K c b d : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} K) (PowerSeries.constantCoeff.{0} c) →
+    Eq.{1} ((PowerSeries.coeff.{0} 2) K) (PowerSeries.constantCoeff.{0} b) →
+      Eq.{1} (HAdd.hAdd.{0, 0, 0} b (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0)) c)) d →
+        Eq.{1} ((PowerSeries.coeff.{0} 2) (HMul.hMul.{0, 0, 0} K (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+          (PowerSeries.constantCoeff.{0} d)
+'SimpleTwoSided.G21K.div_row₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div_coeff₂_K₁ : Eq.{1}
+  ((PowerSeries.coeff.{0} 2)
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.d₁)
+'SimpleTwoSided.G21K.div_coeff₂_K₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.div_coeff₂_K₂ : Eq.{1}
+  ((PowerSeries.coeff.{0} 2)
+    (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+  (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.d₂)
+'SimpleTwoSided.G21K.div_coeff₂_K₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.corrected_nonneg : SimpleTwoSided.G21F.Nonneg3
+    (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.d₁) ∧
+  SimpleTwoSided.G21F.Nonneg3 (PowerSeries.constantCoeff.{0} SimpleTwoSided.G21K.d₂)
+'SimpleTwoSided.G21K.corrected_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.raw₁ : SimpleTwoSided.G21.T
+'SimpleTwoSided.G21K.raw₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.raw₂ : SimpleTwoSided.G21.T
+'SimpleTwoSided.G21K.raw₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.paid₁ : SimpleTwoSided.G21.T
+'SimpleTwoSided.G21K.paid₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.paid₂ : SimpleTwoSided.G21.T
+'SimpleTwoSided.G21K.paid₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.First8 : SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21.T → Prop
+'SimpleTwoSided.G21K.First8' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.witness : RingHom.{0, 0} SimpleTwoSided.G21.T ℚ
+'SimpleTwoSided.G21K.witness' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.values : Eq.{1} (SimpleTwoSided.G21K.witness SimpleTwoSided.G21K.raw₁) 6 ∧
+  Eq.{1} (SimpleTwoSided.G21K.witness SimpleTwoSided.G21K.raw₂) 6 ∧
+    Eq.{1} (SimpleTwoSided.G21K.witness SimpleTwoSided.G21K.paid₁) 30 ∧
+      Eq.{1} (SimpleTwoSided.G21K.witness SimpleTwoSided.G21K.paid₂) 30
+'SimpleTwoSided.G21K.values' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.detected : ∀ {a : SimpleTwoSided.G21.T} {r : ℚ},
+  Eq.{1} (SimpleTwoSided.G21K.witness a) r → Ne.{1} r 0 → Ne.{1} a 0
+'SimpleTwoSided.G21K.detected' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.raw_first₁ : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) I)
+      SimpleTwoSided.G21K.raw₁
+'SimpleTwoSided.G21K.raw_first₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.raw_first₂ : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) I)
+      SimpleTwoSided.G21K.raw₂
+'SimpleTwoSided.G21K.raw_first₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.paid_first₁ : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) I)
+      SimpleTwoSided.G21K.paid₁
+'SimpleTwoSided.G21K.paid_first₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.paid_first₂ : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) I)
+      SimpleTwoSided.G21K.paid₂
+'SimpleTwoSided.G21K.paid_first₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.first_sum : ∀ {F H : SimpleTwoSided.G21F.Tri} {a b : SimpleTwoSided.G21.T} {r s : ℚ},
+  SimpleTwoSided.G21K.First8 F a →
+    SimpleTwoSided.G21K.First8 H b →
+      Eq.{1} (SimpleTwoSided.G21K.witness a) r →
+        Eq.{1} (SimpleTwoSided.G21K.witness b) s →
+          Ne.{1} (HAdd.hAdd.{0, 0, 0} r s) 0 →
+            SimpleTwoSided.G21K.First8 (HAdd.hAdd.{0, 0, 0} F H) (HAdd.hAdd.{0, 0, 0} a b)
+'SimpleTwoSided.G21K.first_sum' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.sums_ne : Ne.{1} (HAdd.hAdd.{0, 0, 0} 6 6) 0 ∧ Ne.{1} (HAdd.hAdd.{0, 0, 0} 30 30) 0
+'SimpleTwoSided.G21K.sums_ne' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.raw_sum : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (HAdd.hAdd.{0, 0, 0}
+        (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) I)
+        (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) I))
+      (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.raw₁ SimpleTwoSided.G21K.raw₂)
+'SimpleTwoSided.G21K.raw_sum' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.paid_sum : ∀ {I : SimpleTwoSided.G21F.Tri},
+  Eq.{1} (PowerSeries.constantCoeff.{0} I) 1 →
+    SimpleTwoSided.G21K.First8
+      (HAdd.hAdd.{0, 0, 0}
+        (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) I)
+        (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) I))
+      (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.paid₁ SimpleTwoSided.G21K.paid₂)
+'SimpleTwoSided.G21K.paid_sum' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.mul_var_nonneg : ∀ {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21F.Nonneg3 a →
+    ∀ (i : Fin 3), SimpleTwoSided.G21F.Nonneg3 (HMul.hMul.{0, 0, 0} a (MvPolynomial.X.{0, 0} i))
+'SimpleTwoSided.G21K.mul_var_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21K.outer_nonneg : ∀ {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21F.Nonneg3 a →
+    ∀ (i : Fin 3),
+      SimpleTwoSided.G21F.Nonneg3
+        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) a) (MvPolynomial.X.{0, 0} i))
+'SimpleTwoSided.G21K.outer_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.paid_nonneg : SimpleTwoSided.G21F.Nonneg3 SimpleTwoSided.G21K.paid₁ ∧
+  SimpleTwoSided.G21F.Nonneg3 SimpleTwoSided.G21K.paid₂
+'SimpleTwoSided.G21K.paid_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.lin₁ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.lin₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.lin₂ : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.lin₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.withK : SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21K.withK' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.actual : Eq.{1} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+  (SimpleTwoSided.G21K.withK SimpleTwoSided.G21F.kk₁ SimpleTwoSided.G21F.kk₂)
+'SimpleTwoSided.G21K.actual' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.difference : ∀ (K L b d : SimpleTwoSided.G21F.Tri),
+  Eq.{1}
+    (HSub.hSub.{0, 0, 0}
+      (SimpleTwoSided.G21K.withK
+        (HAdd.hAdd.{0, 0, 0} K (HMul.hMul.{0, 0, 0} b (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 2)))
+        (HAdd.hAdd.{0, 0, 0} L (HMul.hMul.{0, 0, 0} d (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} 2))))
+      (SimpleTwoSided.G21K.withK K L))
+    (HAdd.hAdd.{0, 0, 0}
+      (SimpleTwoSided.G21K.cross₂ b (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G)
+        (PowerSeries.invOfUnit.{0} (SimpleTwoSided.G21F.dd SimpleTwoSided.G21F.G) 1))
+      (SimpleTwoSided.G21K.cross₂ d (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G)
+        (PowerSeries.invOfUnit.{0} (SimpleTwoSided.G21F.dd SimpleTwoSided.G21F.G) 1)))
+'SimpleTwoSided.G21K.difference' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.both : SimpleTwoSided.G21K.First8
+  (HSub.hSub.{0, 0, 0} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+    (SimpleTwoSided.G21K.withK SimpleTwoSided.G21K.lin₁ SimpleTwoSided.G21K.lin₂))
+  (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.raw₁ SimpleTwoSided.G21K.raw₂)
+'SimpleTwoSided.G21K.both' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.delta₁ : Eq.{1}
+  (HSub.hSub.{0, 0, 0} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+    (SimpleTwoSided.G21K.withK SimpleTwoSided.G21K.lin₁ SimpleTwoSided.G21F.kk₂))
+  (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G)
+    (PowerSeries.invOfUnit.{0} (SimpleTwoSided.G21F.dd SimpleTwoSided.G21F.G) 1))
+'SimpleTwoSided.G21K.delta₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.delta₂ : Eq.{1}
+  (HSub.hSub.{0, 0, 0} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+    (SimpleTwoSided.G21K.withK SimpleTwoSided.G21F.kk₁ SimpleTwoSided.G21K.lin₂))
+  (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.b₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G)
+    (PowerSeries.invOfUnit.{0} (SimpleTwoSided.G21F.dd SimpleTwoSided.G21F.G) 1))
+'SimpleTwoSided.G21K.delta₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.first₁ : SimpleTwoSided.G21K.First8
+  (HSub.hSub.{0, 0, 0} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+    (SimpleTwoSided.G21K.withK SimpleTwoSided.G21K.lin₁ SimpleTwoSided.G21F.kk₂))
+  SimpleTwoSided.G21K.raw₁
+'SimpleTwoSided.G21K.first₁' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.first₂ : SimpleTwoSided.G21K.First8
+  (HSub.hSub.{0, 0, 0} (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G)
+    (SimpleTwoSided.G21K.withK SimpleTwoSided.G21F.kk₁ SimpleTwoSided.G21K.lin₂))
+  SimpleTwoSided.G21K.raw₂
+'SimpleTwoSided.G21K.first₂' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21K.after_C : SimpleTwoSided.G21K.First8
+    (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) 1)
+    SimpleTwoSided.G21K.paid₁ ∧
+  SimpleTwoSided.G21K.First8
+      (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) 1)
+      SimpleTwoSided.G21K.paid₂ ∧
+    SimpleTwoSided.G21K.First8
+        (HAdd.hAdd.{0, 0, 0}
+          (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₁ (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) 1)
+          (SimpleTwoSided.G21K.cross₂ SimpleTwoSided.G21K.d₂ (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) 1))
+        (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21K.paid₁ SimpleTwoSided.G21K.paid₂) ∧
+      SimpleTwoSided.G21F.Nonneg3 SimpleTwoSided.G21K.paid₁ ∧ SimpleTwoSided.G21F.Nonneg3 SimpleTwoSided.G21K.paid₂
+'SimpleTwoSided.G21K.after_C' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.Initial : SimpleTwoSided.G21F.Tri → ℕ → SimpleTwoSided.G21.T → Prop
+'SimpleTwoSided.G21N.Initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.split : ∀ {f : SimpleTwoSided.G21F.Tri} {m : ℕ} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a →
+    ∃ u,
+      Eq.{1} f (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} m) u) ∧
+        Eq.{1} (PowerSeries.constantCoeff.{0} u) a
+'SimpleTwoSided.G21N.Initial.split' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.of_split : ∀ {f : SimpleTwoSided.G21F.Tri} {m : ℕ} {a : SimpleTwoSided.G21.T}
+  (u : SimpleTwoSided.G21F.Tri),
+  Eq.{1} f (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} m) u) →
+    Eq.{1} (PowerSeries.constantCoeff.{0} u) a → SimpleTwoSided.G21N.Initial f m a
+'SimpleTwoSided.G21N.Initial.of_split' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.mul : ∀ {f g : SimpleTwoSided.G21F.Tri} {m n : ℕ} {a b : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a →
+    SimpleTwoSided.G21N.Initial g n b →
+      SimpleTwoSided.G21N.Initial (HMul.hMul.{0, 0, 0} f g) (HAdd.hAdd.{0, 0, 0} m n) (HMul.hMul.{0, 0, 0} a b)
+'SimpleTwoSided.G21N.Initial.mul' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.add : ∀ {f g : SimpleTwoSided.G21F.Tri} {m : ℕ} {a b : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a →
+    SimpleTwoSided.G21N.Initial g m b →
+      SimpleTwoSided.G21N.Initial (HAdd.hAdd.{0, 0, 0} f g) m (HAdd.hAdd.{0, 0, 0} a b)
+'SimpleTwoSided.G21N.Initial.add' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.sq : ∀ {f : SimpleTwoSided.G21F.Tri} {m : ℕ} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a →
+    SimpleTwoSided.G21N.Initial (HPow.hPow.{0, 0, 0} f 2) (HAdd.hAdd.{0, 0, 0} m m) (HPow.hPow.{0, 0, 0} a 2)
+'SimpleTwoSided.G21N.Initial.sq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.at_zero : ∀ {f : SimpleTwoSided.G21F.Tri} {a : SimpleTwoSided.G21.T},
+  Eq.{1} (PowerSeries.constantCoeff.{0} f) a → SimpleTwoSided.G21N.Initial f 0 a
+'SimpleTwoSided.G21N.Initial.at_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.exact_order : ∀ {f : SimpleTwoSided.G21F.Tri} {m : ℕ} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a → Ne.{1} a 0 → Eq.{1} (PowerSeries.order.{0} f) ↑m
+'SimpleTwoSided.G21N.Initial.exact_order' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.Initial.shift : ∀ (n : ℕ), SimpleTwoSided.G21N.Initial (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} n) n 1
+'SimpleTwoSided.G21N.Initial.shift' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.Initial.var : ∀ (i : Fin 3),
+  SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.var3 i) 0 (MvPolynomial.X.{0, 0} i)
+'SimpleTwoSided.G21N.Initial.var' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.baseTerm : SimpleTwoSided.G21F.Tri → SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21N.baseTerm' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.prefactor : ∀ (n : ℕ),
+  SimpleTwoSided.G21N.Initial
+    (HMul.hMul.{0, 0, 0} (SimpleTwoSided.G21F.var3 0) (HPow.hPow.{0, 0, 0} PowerSeries.X.{0} n)) n
+    (MvPolynomial.X.{0, 0} 0)
+'SimpleTwoSided.G21N.prefactor' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.base_initial : ∀ (i : Fin 3),
+  SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21N.baseTerm (SimpleTwoSided.G21F.var3 i)) 4
+    (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} i))
+'SimpleTwoSided.G21N.base_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.trunc_four : Eq.{1} (SimpleTwoSided.G21F.trunc 4 SimpleTwoSided.G21F.G) 0
+'SimpleTwoSided.G21N.trunc_four' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.part_zero : ∀ (i : Fin 3), Eq.{1} (SimpleTwoSided.G21F.part i 0) 0
+'SimpleTwoSided.G21N.part_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.numerator_zero : Eq.{1} (SimpleTwoSided.G21F.nn 0)
+  (SimpleTwoSided.G21N.baseTerm (SimpleTwoSided.G21F.var3 1))
+'SimpleTwoSided.G21N.numerator_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.quot_zero_four : Eq.{1} ((PowerSeries.coeff.{0} 4) (SimpleTwoSided.G21F.quot3 0))
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.quot_zero_four' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.linear_three : Eq.{1} (SimpleTwoSided.G21.subst3 0)
+  (SimpleTwoSided.Formal.linear 3 (SimpleTwoSided.small 3))
+'SimpleTwoSided.G21N.linear_three' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.G_four : Eq.{1} ((PowerSeries.coeff.{0} 4) SimpleTwoSided.G21F.G)
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.G_four' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.G_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21F.G 4
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.G_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.part_at : ∀ {n : ℕ} {f : SimpleTwoSided.G21F.Tri} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f n a →
+    ∀ (i : Fin 3), SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.part i f) n ((MvPolynomial.pderiv.{0, 0} i) a)
+'SimpleTwoSided.G21N.Initial.part_at' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.dx_at : ∀ {n : ℕ} {f : SimpleTwoSided.G21F.Tri} {a : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f (HAdd.hAdd.{0, 0, 0} n 1) a →
+    SimpleTwoSided.G21N.Initial ((PowerSeries.derivative.{0} SimpleTwoSided.G21.T) f) n
+      (HMul.hMul.{0, 0, 0} a (HAdd.hAdd.{0, 0, 0} (↑n) 1))
+'SimpleTwoSided.G21N.Initial.dx_at' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.P_initial : SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G) 4
+  (MvPolynomial.X.{0, 0} 1)
+'SimpleTwoSided.G21N.P_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.T_initial : SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G) 4
+  (MvPolynomial.X.{0, 0} 0)
+'SimpleTwoSided.G21N.T_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.dx_initial : SimpleTwoSided.G21N.Initial
+  ((PowerSeries.derivative.{0} SimpleTwoSided.G21.T) SimpleTwoSided.G21F.G) 3
+  (HMul.hMul.{0, 0, 0} 4 (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1)))
+'SimpleTwoSided.G21N.dx_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.rationalPart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21N.rationalPart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.derivativePart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21N.derivativePart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.crossPart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21N.crossPart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.quadraticPart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21N.quadraticPart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.decomposition : Eq.{1} (SimpleTwoSided.G21F.nn SimpleTwoSided.G21F.G)
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21N.rationalPart SimpleTwoSided.G21N.derivativePart)
+      SimpleTwoSided.G21N.crossPart)
+    SimpleTwoSided.G21N.quadraticPart)
+'SimpleTwoSided.G21N.decomposition' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.rational_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21N.rationalPart 4
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.rational_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.derivative_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21N.derivativePart 7
+  (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 2))
+    (HMul.hMul.{0, 0, 0} 4 (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))))
+'SimpleTwoSided.G21N.derivative_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.k1_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21F.kk₁ 0
+  (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+    (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0)))
+'SimpleTwoSided.G21N.k1_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.k2_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21F.kk₂ 0
+  (HMul.hMul.{0, 0, 0} 2 (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1)))
+'SimpleTwoSided.G21N.k2_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.cross_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21N.crossPart 6
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0)
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0}
+        (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+          (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0)))
+        (MvPolynomial.X.{0, 0} 1))
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} 2 (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1)))
+        (MvPolynomial.X.{0, 0} 0))))
+'SimpleTwoSided.G21N.cross_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.yz_initial : SimpleTwoSided.G21N.Initial
+  (HAdd.hAdd.{0, 0, 0} (SimpleTwoSided.G21F.var3 2) (SimpleTwoSided.G21F.var3 1)) 0
+  (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.yz_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.mixed_initial : SimpleTwoSided.G21N.Initial
+  (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (SimpleTwoSided.G21F.var3 1) (SimpleTwoSided.G21F.var3 2))
+    (HMul.hMul.{0, 0, 0} 4 (SimpleTwoSided.G21F.var3 0)))
+  0
+  (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+    (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0)))
+'SimpleTwoSided.G21N.mixed_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.Q_initial : SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.qq SimpleTwoSided.G21F.G) 8
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0)
+          (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1)))
+        (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) 2))
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0}
+          (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+            (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0)))
+          (MvPolynomial.X.{0, 0} 1))
+        (MvPolynomial.X.{0, 0} 0)))
+    (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1))
+      (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2)))
+'SimpleTwoSided.G21N.Q_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.quadratic_initial : SimpleTwoSided.G21N.Initial SimpleTwoSided.G21N.quadraticPart 8
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0)
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0}
+          (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0)
+            (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1)))
+          (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) 2))
+        (HMul.hMul.{0, 0, 0}
+          (HMul.hMul.{0, 0, 0}
+            (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+              (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0)))
+            (MvPolynomial.X.{0, 0} 1))
+          (MvPolynomial.X.{0, 0} 0)))
+      (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1))
+        (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2))))
+'SimpleTwoSided.G21N.quadratic_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.atOnes : RingHom.{0, 0} SimpleTwoSided.G21.T ℚ
+'SimpleTwoSided.G21N.atOnes' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.initial_values : Eq.{1}
+    (SimpleTwoSided.G21N.atOnes ((PowerSeries.coeff.{0} 4) SimpleTwoSided.G21N.rationalPart)) 1 ∧
+  Eq.{1} (SimpleTwoSided.G21N.atOnes ((PowerSeries.coeff.{0} 7) SimpleTwoSided.G21N.derivativePart)) 4 ∧
+    Eq.{1} (SimpleTwoSided.G21N.atOnes ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21N.crossPart)) 9 ∧
+      Eq.{1} (SimpleTwoSided.G21N.atOnes ((PowerSeries.coeff.{0} 8) SimpleTwoSided.G21N.quadraticPart)) 9
+'SimpleTwoSided.G21N.initial_values' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.nonzero_of_value : ∀ {a : SimpleTwoSided.G21.T} {q : ℚ},
+  Eq.{1} (SimpleTwoSided.G21N.atOnes a) q → Ne.{1} q 0 → Ne.{1} a 0
+'SimpleTwoSided.G21N.nonzero_of_value' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.nonzero : Ne.{1} ((PowerSeries.coeff.{0} 4) SimpleTwoSided.G21N.rationalPart) 0 ∧
+  Ne.{1} ((PowerSeries.coeff.{0} 7) SimpleTwoSided.G21N.derivativePart) 0 ∧
+    Ne.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21N.crossPart) 0 ∧
+      Ne.{1} ((PowerSeries.coeff.{0} 8) SimpleTwoSided.G21N.quadraticPart) 0
+'SimpleTwoSided.G21N.nonzero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.vanishing : (∀ (k : ℕ),
+    LT.lt.{0} k 4 → Eq.{1} ((PowerSeries.coeff.{0} k) SimpleTwoSided.G21N.rationalPart) 0) ∧
+  (∀ (k : ℕ), LT.lt.{0} k 7 → Eq.{1} ((PowerSeries.coeff.{0} k) SimpleTwoSided.G21N.derivativePart) 0) ∧
+    (∀ (k : ℕ), LT.lt.{0} k 6 → Eq.{1} ((PowerSeries.coeff.{0} k) SimpleTwoSided.G21N.crossPart) 0) ∧
+      ∀ (k : ℕ), LT.lt.{0} k 8 → Eq.{1} ((PowerSeries.coeff.{0} k) SimpleTwoSided.G21N.quadraticPart) 0
+'SimpleTwoSided.G21N.vanishing' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.exact_orders : Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.rationalPart) 4 ∧
+  Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.derivativePart) 7 ∧
+    Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.crossPart) 6 ∧
+      Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.quadraticPart) 8
+'SimpleTwoSided.G21N.exact_orders' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21N.Initial.add_higher : ∀ {f g : SimpleTwoSided.G21F.Tri} {m n : ℕ} {a b : SimpleTwoSided.G21.T},
+  SimpleTwoSided.G21N.Initial f m a →
+    SimpleTwoSided.G21N.Initial g n b → LT.lt.{0} m n → SimpleTwoSided.G21N.Initial (HAdd.hAdd.{0, 0, 0} f g) m a
+'SimpleTwoSided.G21N.Initial.add_higher' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.numerator_initial : SimpleTwoSided.G21N.Initial (SimpleTwoSided.G21F.nn SimpleTwoSided.G21F.G) 4
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21N.numerator_initial' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.numerator_order : Eq.{1} (PowerSeries.order.{0} (SimpleTwoSided.G21F.nn SimpleTwoSided.G21F.G)) 4
+'SimpleTwoSided.G21N.numerator_order' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21N.table : Eq.{1} (SimpleTwoSided.G21F.nn SimpleTwoSided.G21F.G)
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21N.rationalPart SimpleTwoSided.G21N.derivativePart)
+        SimpleTwoSided.G21N.crossPart)
+      SimpleTwoSided.G21N.quadraticPart) ∧
+  Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.rationalPart) 4 ∧
+    Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.derivativePart) 7 ∧
+      Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.crossPart) 6 ∧
+        Eq.{1} (PowerSeries.order.{0} SimpleTwoSided.G21N.quadraticPart) 8
+'SimpleTwoSided.G21N.table' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.cols : ℚ → ℚ → ℚ → SimpleTwoSided.G21.T
+'SimpleTwoSided.G21T.cols' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21T.col_wt : ∀ {i j : ℕ},
+  LE.le.{0} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 i) j) 5 →
+    Eq.{1} ((Finsupp.weight.{0, 0, 0} SimpleTwoSided.G21.wt) (SimpleTwoSided.G21.triple 5 i j)) 5
+'SimpleTwoSided.G21T.col_wt' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.cols_wt : ∀ (a b c : ℚ),
+  MvPolynomial.IsWeightedHomogeneous.{0, 0, 0} SimpleTwoSided.G21.wt (SimpleTwoSided.G21T.cols a b c) 5
+'SimpleTwoSided.G21T.cols_wt' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21T.triple_test : ∀ {u v : ℕ},
+  LE.le.{0} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 u) v) 5 →
+    ∀ (i j : ℕ), Eq.{1} (SimpleTwoSided.G21.triple 5 u v) (SimpleTwoSided.G21.triple 5 i j) ↔ Eq.{1} i u ∧ Eq.{1} j v
+'SimpleTwoSided.G21T.triple_test' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.read_cols : ∀ (a b c : ℚ) (i j : ℕ),
+  Eq.{1} (SimpleTwoSided.G21.read3 5 (SimpleTwoSided.G21T.cols a b c) i j)
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0} (ite.{1} (Eq.{1} i 1 ∧ Eq.{1} j 2) a 0) (ite.{1} (Eq.{1} i 2 ∧ Eq.{1} j 0) b 0))
+      (ite.{1} (Eq.{1} i 2 ∧ Eq.{1} j 1) c 0))
+'SimpleTwoSided.G21T.read_cols' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.cols_poly : ∀ (a b c : ℚ),
+  Eq.{1} (SimpleTwoSided.G21T.cols a b c)
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} a)
+          (HMul.hMul.{0, 0, 0}
+            (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) 2))
+            (MvPolynomial.X.{0, 0} 2)))
+        (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} b)
+          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2) (MvPolynomial.X.{0, 0} 2))))
+      (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} c)
+        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2) (MvPolynomial.X.{0, 0} 1))))
+'SimpleTwoSided.G21T.cols_poly' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.subst_cols : ∀ (a b c : ℚ),
+  Eq.{1} (SimpleTwoSided.G21.subst3 (SimpleTwoSided.G21T.cols a b c))
+    (HAdd.hAdd.{0, 0, 0}
+      (HAdd.hAdd.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} a)
+          (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} SimpleTwoSided.p (HPow.hPow.{0, 0, 0} SimpleTwoSided.y 2))
+            SimpleTwoSided.z))
+        (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} b)
+          (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} SimpleTwoSided.p 2) SimpleTwoSided.z)))
+      (HMul.hMul.{0, 0, 0} (MvPolynomial.C.{0, 0} c)
+        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} SimpleTwoSided.p 2) SimpleTwoSided.y)))
+'SimpleTwoSided.G21T.subst_cols' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.sum_cols : Eq.{1}
+  (HAdd.hAdd.{0, 0, 0} (SimpleTwoSided.G21T.cols 0 2 4)
+    (HAdd.hAdd.{0, 0, 0} (SimpleTwoSided.G21T.cols 0 1 4) (SimpleTwoSided.G21T.cols 1 2 6)))
+  (SimpleTwoSided.G21T.cols 1 5 14)
+'SimpleTwoSided.G21T.sum_cols' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.rationalPart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21T.rationalPart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.crossPart : SimpleTwoSided.G21F.Tri
+'SimpleTwoSided.G21T.crossPart' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.grade_rat : SimpleTwoSided.G21F.Grade (-1) SimpleTwoSided.G21T.rationalPart
+'SimpleTwoSided.G21T.grade_rat' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.grade_cross : SimpleTwoSided.G21F.Grade (-1) SimpleTwoSided.G21T.crossPart
+'SimpleTwoSided.G21T.grade_cross' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.ev_rat : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21T.rationalPart)
+  SimpleTwoSided.Examples.purePart
+'SimpleTwoSided.G21T.ev_rat' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.ev_cross : Eq.{1} (SimpleTwoSided.G21F.ev SimpleTwoSided.G21T.crossPart)
+  SimpleTwoSided.Examples.mixedPart
+'SimpleTwoSided.G21T.ev_cross' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.ev_quotient : Eq.{1} (SimpleTwoSided.G21F.ev (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G))
+  SimpleTwoSided.Formal.Z
+'SimpleTwoSided.G21T.ev_quotient' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.low_quotient : ∀ (k : ℕ),
+  LT.lt.{0} k 7 →
+    Eq.{1} ((PowerSeries.coeff.{0} k) (SimpleTwoSided.G21F.quot3 SimpleTwoSided.G21F.G))
+      ((PowerSeries.coeff.{0} k) (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.G21T.rationalPart SimpleTwoSided.G21T.crossPart))
+'SimpleTwoSided.G21T.low_quotient' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.linear_row : Eq.{1} (SimpleTwoSided.G21.subst3 (SimpleTwoSided.G21T.cols 0 2 4))
+  (SimpleTwoSided.Formal.linear 5 (SimpleTwoSided.small 5))
+'SimpleTwoSided.G21T.linear_row' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.rational_row : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.rationalPart)
+  (SimpleTwoSided.G21T.cols 0 1 4)
+'SimpleTwoSided.G21T.rational_row' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.cross_row : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.crossPart)
+  (SimpleTwoSided.G21T.cols 1 2 6)
+'SimpleTwoSided.G21T.cross_row' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.split_six : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21F.G)
+  (HAdd.hAdd.{0, 0, 0} (SimpleTwoSided.G21T.cols 0 2 4)
+    (HAdd.hAdd.{0, 0, 0} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.rationalPart)
+      ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.crossPart)))
+'SimpleTwoSided.G21T.split_six' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.total_row : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21F.G)
+  (SimpleTwoSided.G21T.cols 1 5 14)
+'SimpleTwoSided.G21T.total_row' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.g_four : Eq.{1} ((PowerSeries.coeff.{0} 4) SimpleTwoSided.G21F.G)
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+'SimpleTwoSided.G21T.g_four' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.derivatives_four : Eq.{1} ((PowerSeries.coeff.{0} 4) (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G))
+    (MvPolynomial.X.{0, 0} 1) ∧
+  Eq.{1} ((PowerSeries.coeff.{0} 4) (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G)) (MvPolynomial.X.{0, 0} 0)
+'SimpleTwoSided.G21T.derivatives_four' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.inv_zero : Eq.{1}
+  (PowerSeries.constantCoeff.{0} (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)) 1
+'SimpleTwoSided.G21T.inv_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.k_constants : Eq.{1}
+    (PowerSeries.constantCoeff.{0}
+      (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+    (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 1) (MvPolynomial.X.{0, 0} 2))
+      (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0))) ∧
+  Eq.{1}
+    (PowerSeries.constantCoeff.{0}
+      (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+    (HMul.hMul.{0, 0, 0} 2 (HAdd.hAdd.{0, 0, 0} (MvPolynomial.X.{0, 0} 2) (MvPolynomial.X.{0, 0} 1)))
+'SimpleTwoSided.G21T.k_constants' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.first_cross : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.crossPart)
+  (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0)
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0}
+        (PowerSeries.constantCoeff.{0}
+          (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₁ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+        ((PowerSeries.coeff.{0} 4) (SimpleTwoSided.G21F.gp SimpleTwoSided.G21F.G)))
+      (HMul.hMul.{0, 0, 0}
+        (PowerSeries.constantCoeff.{0}
+          (HMul.hMul.{0, 0, 0} SimpleTwoSided.G21F.kk₂ (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+        ((PowerSeries.coeff.{0} 4) (SimpleTwoSided.G21F.gt SimpleTwoSided.G21F.G)))))
+'SimpleTwoSided.G21T.first_cross' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.inv_one_coeff : Eq.{1}
+  ((PowerSeries.coeff.{0} 1) (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)) 0
+'SimpleTwoSided.G21T.inv_one_coeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.inv_two_coeff : Eq.{1}
+  ((PowerSeries.coeff.{0} 2) (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))
+  (HMul.hMul.{0, 0, 0} 4 (MvPolynomial.X.{0, 0} 0))
+'SimpleTwoSided.G21T.inv_two_coeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.rational_sources : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.rationalPart)
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2) (MvPolynomial.X.{0, 0} 2))
+        (PowerSeries.constantCoeff.{0} (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1)))
+      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 4 (HPow.hPow.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) 2))
+        ((PowerSeries.coeff.{0} 1) (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))))
+    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} (MvPolynomial.X.{0, 0} 0) (MvPolynomial.X.{0, 0} 1))
+      ((PowerSeries.coeff.{0} 2) (PowerSeries.invOfUnit.{0} SimpleTwoSided.G21F.cc 1))))
+'SimpleTwoSided.G21T.rational_sources' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@SimpleTwoSided.G21T.table_six : ∀ {f : SimpleTwoSided.G21.T},
+  MvPolynomial.IsWeightedHomogeneous.{0, 0, 0} SimpleTwoSided.G21.wt f 5 →
+    Eq.{1} (SimpleTwoSided.G21.subst3 f) (SimpleTwoSided.Formal.linear 5 ((PowerSeries.coeff.{0} 5) SimpleTwoSided.S)) →
+      Eq.{1} f (SimpleTwoSided.G21T.cols 0 2 4) ∧
+        Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.rationalPart) (SimpleTwoSided.G21T.cols 0 1 4) ∧
+          Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21T.crossPart) (SimpleTwoSided.G21T.cols 1 2 6) ∧
+            Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.G21F.G) (SimpleTwoSided.G21T.cols 1 5 14)
+'SimpleTwoSided.G21T.table_six' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.signed_six : ∀ (i j : ℕ),
+  LE.le.{0} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 i) j) 5 →
+    Eq.{1} (↑(SimpleTwoSided.G21.gammaZ 6 i j))
+      (HAdd.hAdd.{0, 0, 0}
+        (HAdd.hAdd.{0, 0, 0} (ite.{1} (Eq.{1} i 1 ∧ Eq.{1} j 2) 1 0) (ite.{1} (Eq.{1} i 2 ∧ Eq.{1} j 0) 5 0))
+        (ite.{1} (Eq.{1} i 2 ∧ Eq.{1} j 1) 14 0))
+'SimpleTwoSided.G21T.signed_six' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.s_six_from_rows : Eq.{1} ((PowerSeries.coeff.{0} 6) SimpleTwoSided.S)
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} SimpleTwoSided.p (HPow.hPow.{0, 0, 0} SimpleTwoSided.y 2))
+        SimpleTwoSided.z)
+      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 5 (HPow.hPow.{0, 0, 0} SimpleTwoSided.p 2)) SimpleTwoSided.z))
+    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 14 (HPow.hPow.{0, 0, 0} SimpleTwoSided.p 2)) SimpleTwoSided.y))
+'SimpleTwoSided.G21T.s_six_from_rows' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.enum_from_rows : Eq.{1} (SimpleTwoSided.enumerator 6)
+  (HAdd.hAdd.{0, 0, 0}
+    (HAdd.hAdd.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t)
+          (HPow.hPow.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t) 2))
+        (HAdd.hAdd.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t)))
+      (HMul.hMul.{0, 0, 0}
+        (HMul.hMul.{0, 0, 0} 5 (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t) 2))
+        (HAdd.hAdd.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t))))
+    (HMul.hMul.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0} 14 (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t) 2))
+      (HAdd.hAdd.{0, 0, 0} SimpleTwoSided.s SimpleTwoSided.t)))
+'SimpleTwoSided.G21T.enum_from_rows' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+SimpleTwoSided.G21T.value_from_rows : Eq.{1} (SimpleTwoSided.Examples.at23 (SimpleTwoSided.enumerator 6)) 4830
+'SimpleTwoSided.G21T.value_from_rows' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

@@ -1,0 +1,5 @@
+def SimpleTwoSided.Claim : Prop :=
+∀ (n : ℕ), 1 ≤ n → ∃ g, enumerator n = expansion n g
+def SimpleTwoSided.Counterexample : Prop :=
+∃ n, 1 ≤ n ∧ ∀ (g : ℕ → ℕ → ℕ), enumerator n ≠ expansion n g
+'SimpleTwoSided.counterexample_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

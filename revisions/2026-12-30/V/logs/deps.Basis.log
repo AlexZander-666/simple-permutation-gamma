@@ -1,0 +1,6 @@
+TOOL/lib/lean/Init.olean
+TOOL/lib/lean/Init.olean
+OBJECTS/Claim.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Eval/Coeff.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean

@@ -1,0 +1,4 @@
+G21H.main	Basis.unique G21F.claim_from_rows Bridge.small_cases G21F.actual_expansion G21F.signed_induction G21F.row_positive G21F.row_identity G21F.independent_cut G21F.quotient_nonneg G21F.signed_jets Formal.G21L3.gp_term_cut G21.subst3_injective G21.signedLift_spec Bridge.linear_small	simple_two_sided Formal.all_coeff Formal.positive Formal.G21L3.small_pos Formal.G21L3.claim_via_geom G21F.match_full G21F.match_trunc G21F.truncated_positive
+G21F.match_full	Formal.G21L3.small_pos	G21F.signed_induction
+G21F.truncated_positive	G21F.match_trunc	Formal.G21L3.small_pos
+simple_two_sided	Formal.all_coeff	G21F.claim_from_rows

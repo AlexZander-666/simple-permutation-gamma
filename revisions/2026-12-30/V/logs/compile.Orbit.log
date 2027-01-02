@@ -1,0 +1,3 @@
+'SimpleTwoSided.G21.enum_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.enum_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.recover_signed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'SimpleTwoSided.Formal.inverse_equation' depends on axioms: [propext, Classical.choice, Quot.sound]

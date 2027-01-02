@@ -1,0 +1,2 @@
+'SimpleTwoSided.G21.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.lowest_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SimpleTwoSided.G21.expansion_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.square_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.fullQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.fullZ' depends on axioms: [propext, Classical.choice, Quot.sound]

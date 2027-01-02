@@ -1,0 +1,8 @@
+TOOL/lib/lean/Init.olean
+TOOL/lib/lean/Init.olean
+OBJECTS/Claim.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/PDeriv.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Substitution.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Derivative.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Rat/Cast/Order.olean

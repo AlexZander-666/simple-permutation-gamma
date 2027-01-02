@@ -1,0 +1,4 @@
+'SimpleTwoSided.G21.basis_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.allowed_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.signed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21.gammaZ_support' depends on axioms: [propext, Classical.choice, Quot.sound]

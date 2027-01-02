@@ -1,0 +1,4718 @@
+[
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Claim.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Claim",
+    "phase": "deps",
+    "rss_kib": 77664,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:03:54.084894+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Claim.olean",
+      "Claim.lean"
+    ],
+    "cpu_system": 0.41,
+    "cpu_user": 0.57,
+    "env": {},
+    "exit": 0,
+    "module": "Claim",
+    "phase": "compile",
+    "rss_kib": 2010376,
+    "seconds": 0.99,
+    "started_utc": "2026-12-30T13:03:54.121610+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Kernel.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Kernel",
+    "phase": "deps",
+    "rss_kib": 77680,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:03:55.114582+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Kernel.olean",
+      "Kernel.lean"
+    ],
+    "cpu_system": 0.35,
+    "cpu_user": 1.43,
+    "env": {},
+    "exit": 0,
+    "module": "Kernel",
+    "phase": "compile",
+    "rss_kib": 1678128,
+    "seconds": 1.8,
+    "started_utc": "2026-12-30T13:03:55.157302+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeAlgebra.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeAlgebra",
+    "phase": "deps",
+    "rss_kib": 77680,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:03:56.967989+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeAlgebra.olean",
+      "BridgeAlgebra.lean"
+    ],
+    "cpu_system": 0.34,
+    "cpu_user": 0.71,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeAlgebra",
+    "phase": "compile",
+    "rss_kib": 1622756,
+    "seconds": 1.07,
+    "started_utc": "2026-12-30T13:03:57.003154+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Common.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Common",
+    "phase": "deps",
+    "rss_kib": 77768,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:03:58.080932+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Common.olean",
+      "Common.lean"
+    ],
+    "cpu_system": 0.46,
+    "cpu_user": 0.69,
+    "env": {},
+    "exit": 0,
+    "module": "Common",
+    "phase": "compile",
+    "rss_kib": 2305528,
+    "seconds": 1.16,
+    "started_utc": "2026-12-30T13:03:58.122181+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridSort.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridSort",
+    "phase": "deps",
+    "rss_kib": 77748,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:03:59.291693+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridSort.olean",
+      "GridSort.lean"
+    ],
+    "cpu_system": 0.43,
+    "cpu_user": 1.17,
+    "env": {},
+    "exit": 0,
+    "module": "GridSort",
+    "phase": "compile",
+    "rss_kib": 2030636,
+    "seconds": 1.61,
+    "started_utc": "2026-12-30T13:03:59.329969+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockProj.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockProj",
+    "phase": "deps",
+    "rss_kib": 77752,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:00.947207+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockProj.olean",
+      "BlockProj.lean"
+    ],
+    "cpu_system": 0.44,
+    "cpu_user": 1.13,
+    "env": {},
+    "exit": 0,
+    "module": "BlockProj",
+    "phase": "compile",
+    "rss_kib": 2045608,
+    "seconds": 1.58,
+    "started_utc": "2026-12-30T13:04:00.983115+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Basis.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Basis",
+    "phase": "deps",
+    "rss_kib": 78044,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:02.572189+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Basis.olean",
+      "Basis.lean"
+    ],
+    "cpu_system": 0.43,
+    "cpu_user": 0.85,
+    "env": {},
+    "exit": 0,
+    "module": "Basis",
+    "phase": "compile",
+    "rss_kib": 2054592,
+    "seconds": 1.29,
+    "started_utc": "2026-12-30T13:04:02.606108+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "RunWord.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "RunWord",
+    "phase": "deps",
+    "rss_kib": 78044,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:03.898187+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/RunWord.olean",
+      "RunWord.lean"
+    ],
+    "cpu_system": 0.44,
+    "cpu_user": 1.49,
+    "env": {},
+    "exit": 0,
+    "module": "RunWord",
+    "phase": "compile",
+    "rss_kib": 2079544,
+    "seconds": 1.96,
+    "started_utc": "2026-12-30T13:04:03.934143+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "PosOps.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "PosOps",
+    "phase": "deps",
+    "rss_kib": 78052,
+    "seconds": 0.02,
+    "started_utc": "2026-12-30T13:04:05.897562+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/PosOps.olean",
+      "PosOps.lean"
+    ],
+    "cpu_system": 0.47,
+    "cpu_user": 0.76,
+    "env": {},
+    "exit": 0,
+    "module": "PosOps",
+    "phase": "compile",
+    "rss_kib": 2317252,
+    "seconds": 1.25,
+    "started_utc": "2026-12-30T13:04:05.930083+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "SeriesBase.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "SeriesBase",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:07.190837+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/SeriesBase.olean",
+      "SeriesBase.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 1.22,
+    "env": {},
+    "exit": 0,
+    "module": "SeriesBase",
+    "phase": "compile",
+    "rss_kib": 2520732,
+    "seconds": 1.76,
+    "started_utc": "2026-12-30T13:04:07.225859+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "LinearDef.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "LinearDef",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:08.991161+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/LinearDef.olean",
+      "LinearDef.lean"
+    ],
+    "cpu_system": 0.47,
+    "cpu_user": 0.71,
+    "env": {},
+    "exit": 0,
+    "module": "LinearDef",
+    "phase": "compile",
+    "rss_kib": 2308876,
+    "seconds": 1.25,
+    "started_utc": "2026-12-30T13:04:09.025849+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeMap.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeMap",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:10.282305+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeMap.olean",
+      "BridgeMap.lean"
+    ],
+    "cpu_system": 0.46,
+    "cpu_user": 0.71,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeMap",
+    "phase": "compile",
+    "rss_kib": 2304240,
+    "seconds": 1.23,
+    "started_utc": "2026-12-30T13:04:10.316536+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridLabels.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridLabels",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:11.557010+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridLabels.olean",
+      "GridLabels.lean"
+    ],
+    "cpu_system": 0.45,
+    "cpu_user": 0.83,
+    "env": {},
+    "exit": 0,
+    "module": "GridLabels",
+    "phase": "compile",
+    "rss_kib": 2033252,
+    "seconds": 1.35,
+    "started_utc": "2026-12-30T13:04:11.590688+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockTouch.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockTouch",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:12.946878+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockTouch.olean",
+      "BlockTouch.lean"
+    ],
+    "cpu_system": 0.45,
+    "cpu_user": 1.03,
+    "env": {},
+    "exit": 0,
+    "module": "BlockTouch",
+    "phase": "compile",
+    "rss_kib": 2034632,
+    "seconds": 1.57,
+    "started_utc": "2026-12-30T13:04:12.982596+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeNat.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeNat",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:14.556939+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeNat.olean",
+      "BridgeNat.lean"
+    ],
+    "cpu_system": 0.44,
+    "cpu_user": 0.78,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeNat",
+    "phase": "compile",
+    "rss_kib": 2064044,
+    "seconds": 1.29,
+    "started_utc": "2026-12-30T13:04:14.592249+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeLow.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLow",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:15.887510+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeLow.olean",
+      "BridgeLow.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 1.02,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLow",
+    "phase": "compile",
+    "rss_kib": 2319332,
+    "seconds": 1.6,
+    "started_utc": "2026-12-30T13:04:15.920611+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeLower.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLower",
+    "phase": "deps",
+    "rss_kib": 78064,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:17.529069+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeLower.olean",
+      "BridgeLower.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 1.0,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLower",
+    "phase": "compile",
+    "rss_kib": 2327908,
+    "seconds": 1.57,
+    "started_utc": "2026-12-30T13:04:17.564904+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Weights.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Weights",
+    "phase": "deps",
+    "rss_kib": 78140,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:19.143940+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Weights.olean",
+      "Weights.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 0.92,
+    "env": {},
+    "exit": 0,
+    "module": "Weights",
+    "phase": "compile",
+    "rss_kib": 2521100,
+    "seconds": 1.51,
+    "started_utc": "2026-12-30T13:04:19.177942+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Euler.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Euler",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:20.696891+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Euler.olean",
+      "Euler.lean"
+    ],
+    "cpu_system": 0.54,
+    "cpu_user": 1.26,
+    "env": {},
+    "exit": 0,
+    "module": "Euler",
+    "phase": "compile",
+    "rss_kib": 2527048,
+    "seconds": 1.89,
+    "started_utc": "2026-12-30T13:04:20.733990+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeJet.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeJet",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:22.632094+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeJet.olean",
+      "BridgeJet.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 1.05,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeJet",
+    "phase": "compile",
+    "rss_kib": 2326952,
+    "seconds": 1.63,
+    "started_utc": "2026-12-30T13:04:22.666217+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeCone.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeCone",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:24.301112+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeCone.olean",
+      "BridgeCone.lean"
+    ],
+    "cpu_system": 0.47,
+    "cpu_user": 0.76,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeCone",
+    "phase": "compile",
+    "rss_kib": 2310256,
+    "seconds": 1.3,
+    "started_utc": "2026-12-30T13:04:24.334877+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeProbe.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeProbe",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:25.642792+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeProbe.olean",
+      "BridgeProbe.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.73,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeProbe",
+    "phase": "compile",
+    "rss_kib": 2308536,
+    "seconds": 1.29,
+    "started_utc": "2026-12-30T13:04:25.680133+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridWeight.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "GridWeight",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:26.976102+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridWeight.olean",
+      "GridWeight.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.98,
+    "env": {},
+    "exit": 0,
+    "module": "GridWeight",
+    "phase": "compile",
+    "rss_kib": 2328960,
+    "seconds": 1.55,
+    "started_utc": "2026-12-30T13:04:27.014120+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockLayout.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockLayout",
+    "phase": "deps",
+    "rss_kib": 78096,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:28.572054+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockLayout.olean",
+      "BlockLayout.lean"
+    ],
+    "cpu_system": 0.42,
+    "cpu_user": 1.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockLayout",
+    "phase": "compile",
+    "rss_kib": 2036124,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:04:28.605347+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Agreement.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Agreement",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:30.104189+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Agreement.olean",
+      "Agreement.lean"
+    ],
+    "cpu_system": 0.51,
+    "cpu_user": 0.94,
+    "env": {},
+    "exit": 0,
+    "module": "Agreement",
+    "phase": "compile",
+    "rss_kib": 2515980,
+    "seconds": 1.54,
+    "started_utc": "2026-12-30T13:04:30.137992+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "InverseJet.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "InverseJet",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:31.684203+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/InverseJet.olean",
+      "InverseJet.lean"
+    ],
+    "cpu_system": 0.55,
+    "cpu_user": 1.53,
+    "env": {},
+    "exit": 0,
+    "module": "InverseJet",
+    "phase": "compile",
+    "rss_kib": 2551268,
+    "seconds": 2.18,
+    "started_utc": "2026-12-30T13:04:31.717456+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeOperator.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeOperator",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:33.907736+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeOperator.olean",
+      "BridgeOperator.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 0.96,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeOperator",
+    "phase": "compile",
+    "rss_kib": 2332420,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:04:33.941375+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeTriangular.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeTriangular",
+    "phase": "deps",
+    "rss_kib": 78096,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:35.469027+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeTriangular.olean",
+      "BridgeTriangular.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.73,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeTriangular",
+    "phase": "compile",
+    "rss_kib": 2311264,
+    "seconds": 1.27,
+    "started_utc": "2026-12-30T13:04:35.503708+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridTransform.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridTransform",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:36.778351+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridTransform.olean",
+      "GridTransform.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.96,
+    "env": {},
+    "exit": 0,
+    "module": "GridTransform",
+    "phase": "compile",
+    "rss_kib": 2319944,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:04:36.811612+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockDescent.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockDescent",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:38.335841+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockDescent.olean",
+      "BlockDescent.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 1.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockDescent",
+    "phase": "compile",
+    "rss_kib": 2324864,
+    "seconds": 1.58,
+    "started_utc": "2026-12-30T13:04:38.370169+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockCut.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockCut",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:39.953743+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockCut.olean",
+      "BlockCut.lean"
+    ],
+    "cpu_system": 0.44,
+    "cpu_user": 0.97,
+    "env": {},
+    "exit": 0,
+    "module": "BlockCut",
+    "phase": "compile",
+    "rss_kib": 2039340,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:04:39.987604+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridJet.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridJet",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:41.481067+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridJet.olean",
+      "GridJet.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 1.36,
+    "env": {},
+    "exit": 0,
+    "module": "GridJet",
+    "phase": "compile",
+    "rss_kib": 2532472,
+    "seconds": 1.96,
+    "started_utc": "2026-12-30T13:04:41.515664+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeLinear.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLinear",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:43.483298+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeLinear.olean",
+      "BridgeLinear.lean"
+    ],
+    "cpu_system": 0.45,
+    "cpu_user": 0.95,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeLinear",
+    "phase": "compile",
+    "rss_kib": 2328036,
+    "seconds": 1.46,
+    "started_utc": "2026-12-30T13:04:43.516946+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeFinal.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeFinal",
+    "phase": "deps",
+    "rss_kib": 77948,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:44.987016+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeFinal.olean",
+      "BridgeFinal.lean"
+    ],
+    "cpu_system": 0.46,
+    "cpu_user": 0.65,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeFinal",
+    "phase": "compile",
+    "rss_kib": 2308104,
+    "seconds": 1.18,
+    "started_utc": "2026-12-30T13:04:45.020854+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Signed.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Signed",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:46.202973+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Signed.olean",
+      "Signed.lean"
+    ],
+    "cpu_system": 0.45,
+    "cpu_user": 0.88,
+    "env": {},
+    "exit": 0,
+    "module": "Signed",
+    "phase": "compile",
+    "rss_kib": 2314424,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:04:46.236670+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridOp.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridOp",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:47.644720+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridOp.olean",
+      "GridOp.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 1.07,
+    "env": {},
+    "exit": 0,
+    "module": "GridOp",
+    "phase": "compile",
+    "rss_kib": 2321048,
+    "seconds": 1.63,
+    "started_utc": "2026-12-30T13:04:47.679161+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockCount.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BlockCount",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:49.316797+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockCount.olean",
+      "BlockCount.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.95,
+    "env": {},
+    "exit": 0,
+    "module": "BlockCount",
+    "phase": "compile",
+    "rss_kib": 2321156,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:04:49.350168+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BridgeAll.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeAll",
+    "phase": "deps",
+    "rss_kib": 78100,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:50.855244+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BridgeAll.olean",
+      "BridgeAll.lean"
+    ],
+    "cpu_system": 0.47,
+    "cpu_user": 0.77,
+    "env": {},
+    "exit": 0,
+    "module": "BridgeAll",
+    "phase": "compile",
+    "rss_kib": 2322708,
+    "seconds": 1.31,
+    "started_utc": "2026-12-30T13:04:50.893520+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Weighted.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Weighted",
+    "phase": "deps",
+    "rss_kib": 78100,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:52.208666+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Weighted.olean",
+      "Weighted.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 1.74,
+    "env": {},
+    "exit": 0,
+    "module": "Weighted",
+    "phase": "compile",
+    "rss_kib": 2359560,
+    "seconds": 2.35,
+    "started_utc": "2026-12-30T13:04:52.243466+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Cells.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Cells",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:54.597266+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Cells.olean",
+      "Cells.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.47,
+    "env": {},
+    "exit": 0,
+    "module": "Cells",
+    "phase": "compile",
+    "rss_kib": 2354500,
+    "seconds": 2.09,
+    "started_utc": "2026-12-30T13:04:54.632077+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "GridFinal.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "GridFinal",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:56.723630+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/GridFinal.olean",
+      "GridFinal.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.74,
+    "env": {},
+    "exit": 0,
+    "module": "GridFinal",
+    "phase": "compile",
+    "rss_kib": 2316748,
+    "seconds": 1.28,
+    "started_utc": "2026-12-30T13:04:56.758236+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockBinary.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockBinary",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:58.044166+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockBinary.olean",
+      "BlockBinary.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 0.89,
+    "env": {},
+    "exit": 0,
+    "module": "BlockBinary",
+    "phase": "compile",
+    "rss_kib": 2317712,
+    "seconds": 1.45,
+    "started_utc": "2026-12-30T13:04:58.078149+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockSub.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "BlockSub",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:04:59.538603+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockSub.olean",
+      "BlockSub.lean"
+    ],
+    "cpu_system": 0.46,
+    "cpu_user": 0.9,
+    "env": {},
+    "exit": 0,
+    "module": "BlockSub",
+    "phase": "compile",
+    "rss_kib": 2317224,
+    "seconds": 1.43,
+    "started_utc": "2026-12-30T13:04:59.572453+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Orbit.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Orbit",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:01.007676+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Orbit.olean",
+      "Orbit.lean"
+    ],
+    "cpu_system": 0.51,
+    "cpu_user": 1.4,
+    "env": {},
+    "exit": 0,
+    "module": "Orbit",
+    "phase": "compile",
+    "rss_kib": 2364360,
+    "seconds": 2.01,
+    "started_utc": "2026-12-30T13:05:01.041365+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Representative.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Representative",
+    "phase": "deps",
+    "rss_kib": 78108,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:03.055501+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Representative.olean",
+      "Representative.lean"
+    ],
+    "cpu_system": 0.7,
+    "cpu_user": 4.65,
+    "env": {},
+    "exit": 0,
+    "module": "Representative",
+    "phase": "compile",
+    "rss_kib": 2749748,
+    "seconds": 5.6,
+    "started_utc": "2026-12-30T13:05:03.089529+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "InverseSeries.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "InverseSeries",
+    "phase": "deps",
+    "rss_kib": 78724,
+    "seconds": 0.02,
+    "started_utc": "2026-12-30T13:05:08.694227+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/InverseSeries.olean",
+      "InverseSeries.lean"
+    ],
+    "cpu_system": 0.54,
+    "cpu_user": 1.22,
+    "env": {},
+    "exit": 0,
+    "module": "InverseSeries",
+    "phase": "compile",
+    "rss_kib": 2532476,
+    "seconds": 1.84,
+    "started_utc": "2026-12-30T13:05:08.726215+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "BlockFinal.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "BlockFinal",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:10.574047+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/BlockFinal.olean",
+      "BlockFinal.lean"
+    ],
+    "cpu_system": 0.48,
+    "cpu_user": 0.94,
+    "env": {},
+    "exit": 0,
+    "module": "BlockFinal",
+    "phase": "compile",
+    "rss_kib": 2322396,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:05:10.607104+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Support.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Support",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:12.105943+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Support.olean",
+      "Support.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 1.04,
+    "env": {},
+    "exit": 0,
+    "module": "Support",
+    "phase": "compile",
+    "rss_kib": 2333676,
+    "seconds": 1.61,
+    "started_utc": "2026-12-30T13:05:12.140495+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "RationalPart.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "RationalPart",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:13.754493+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/RationalPart.olean",
+      "RationalPart.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 1.56,
+    "env": {},
+    "exit": 0,
+    "module": "RationalPart",
+    "phase": "compile",
+    "rss_kib": 2538228,
+    "seconds": 2.15,
+    "started_utc": "2026-12-30T13:05:13.789434+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Link.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Link",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:15.943627+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Link.olean",
+      "Link.lean"
+    ],
+    "cpu_system": 0.49,
+    "cpu_user": 0.88,
+    "env": {},
+    "exit": 0,
+    "module": "Link",
+    "phase": "compile",
+    "rss_kib": 2356988,
+    "seconds": 1.44,
+    "started_utc": "2026-12-30T13:05:15.977797+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "RegularCorrection.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "RegularCorrection",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:17.427991+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/RegularCorrection.olean",
+      "RegularCorrection.lean"
+    ],
+    "cpu_system": 0.51,
+    "cpu_user": 1.58,
+    "env": {},
+    "exit": 0,
+    "module": "RegularCorrection",
+    "phase": "compile",
+    "rss_kib": 2537692,
+    "seconds": 2.18,
+    "started_utc": "2026-12-30T13:05:17.461853+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Recovery.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Recovery",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:19.649289+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Recovery.olean",
+      "Recovery.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 0.83,
+    "env": {},
+    "exit": 0,
+    "module": "Recovery",
+    "phase": "compile",
+    "rss_kib": 2358580,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:05:19.683312+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Eliminate.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Eliminate",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.02,
+    "started_utc": "2026-12-30T13:05:21.092512+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Eliminate.olean",
+      "Eliminate.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.26,
+    "env": {},
+    "exit": 0,
+    "module": "Eliminate",
+    "phase": "compile",
+    "rss_kib": 2531332,
+    "seconds": 1.87,
+    "started_utc": "2026-12-30T13:05:21.124114+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Components.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Components",
+    "phase": "deps",
+    "rss_kib": 78120,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:23.001573+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Components.olean",
+      "Components.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 1.06,
+    "env": {},
+    "exit": 0,
+    "module": "Components",
+    "phase": "compile",
+    "rss_kib": 2530908,
+    "seconds": 1.67,
+    "started_utc": "2026-12-30T13:05:23.035725+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Absorption.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Absorption",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:24.713169+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Absorption.olean",
+      "Absorption.lean"
+    ],
+    "cpu_system": 0.51,
+    "cpu_user": 1.45,
+    "env": {},
+    "exit": 0,
+    "module": "Absorption",
+    "phase": "compile",
+    "rss_kib": 2542292,
+    "seconds": 2.05,
+    "started_utc": "2026-12-30T13:05:24.746127+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "PositiveRhs.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "PositiveRhs",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:26.802045+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/PositiveRhs.olean",
+      "PositiveRhs.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 0.95,
+    "env": {},
+    "exit": 0,
+    "module": "PositiveRhs",
+    "phase": "compile",
+    "rss_kib": 2526776,
+    "seconds": 1.73,
+    "started_utc": "2026-12-30T13:05:26.834952+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Examples.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Examples",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:28.574683+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Examples.olean",
+      "Examples.lean"
+    ],
+    "cpu_system": 0.55,
+    "cpu_user": 2.22,
+    "env": {},
+    "exit": 0,
+    "module": "Examples",
+    "phase": "compile",
+    "rss_kib": 2559080,
+    "seconds": 2.96,
+    "started_utc": "2026-12-30T13:05:28.609112+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Theorem.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Theorem",
+    "phase": "deps",
+    "rss_kib": 78096,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:31.576339+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Theorem.olean",
+      "Theorem.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 0.77,
+    "env": {},
+    "exit": 0,
+    "module": "Theorem",
+    "phase": "compile",
+    "rss_kib": 2528992,
+    "seconds": 1.34,
+    "started_utc": "2026-12-30T13:05:31.609946+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Geom.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21Geom",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:32.957262+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Geom.olean",
+      "G21Geom.lean"
+    ],
+    "cpu_system": 0.59,
+    "cpu_user": 2.66,
+    "env": {},
+    "exit": 0,
+    "module": "G21Geom",
+    "phase": "compile",
+    "rss_kib": 2572180,
+    "seconds": 3.42,
+    "started_utc": "2026-12-30T13:05:32.992881+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Coordinates.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Coordinates",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:36.419413+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Coordinates.olean",
+      "Coordinates.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.88,
+    "env": {},
+    "exit": 0,
+    "module": "Coordinates",
+    "phase": "compile",
+    "rss_kib": 2535064,
+    "seconds": 1.48,
+    "started_utc": "2026-12-30T13:05:36.456627+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Four.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Four",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:37.944375+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Four.olean",
+      "Four.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 0.89,
+    "env": {},
+    "exit": 0,
+    "module": "Four",
+    "phase": "compile",
+    "rss_kib": 2539928,
+    "seconds": 1.48,
+    "started_utc": "2026-12-30T13:05:37.978951+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Identity.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "Identity",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:39.465291+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Identity.olean",
+      "Identity.lean"
+    ],
+    "cpu_system": 0.51,
+    "cpu_user": 0.69,
+    "env": {},
+    "exit": 0,
+    "module": "Identity",
+    "phase": "compile",
+    "rss_kib": 2521200,
+    "seconds": 1.26,
+    "started_utc": "2026-12-30T13:05:39.503433+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Deriv.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21Deriv",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:40.770397+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Deriv.olean",
+      "G21Deriv.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.84,
+    "env": {},
+    "exit": 0,
+    "module": "G21Deriv",
+    "phase": "compile",
+    "rss_kib": 2551468,
+    "seconds": 2.47,
+    "started_utc": "2026-12-30T13:05:40.804875+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "Rows.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "Rows",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:43.276587+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/Rows.olean",
+      "Rows.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.18,
+    "env": {},
+    "exit": 0,
+    "module": "Rows",
+    "phase": "compile",
+    "rss_kib": 2541720,
+    "seconds": 1.79,
+    "started_utc": "2026-12-30T13:05:43.311253+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Match.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21Match",
+    "phase": "deps",
+    "rss_kib": 78088,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:45.111075+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Match.olean",
+      "G21Match.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.95,
+    "env": {},
+    "exit": 0,
+    "module": "G21Match",
+    "phase": "compile",
+    "rss_kib": 2539224,
+    "seconds": 1.63,
+    "started_utc": "2026-12-30T13:05:45.144568+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Weight.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21Weight",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:46.780487+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Weight.olean",
+      "G21Weight.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.0,
+    "env": {},
+    "exit": 0,
+    "module": "G21Weight",
+    "phase": "compile",
+    "rss_kib": 2545748,
+    "seconds": 1.61,
+    "started_utc": "2026-12-30T13:05:46.814498+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Table.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21Table",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:48.428866+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Table.olean",
+      "G21Table.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 1.12,
+    "env": {},
+    "exit": 0,
+    "module": "G21Table",
+    "phase": "compile",
+    "rss_kib": 2537372,
+    "seconds": 1.71,
+    "started_utc": "2026-12-30T13:05:48.464338+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Eval.lean"
+    ],
+    "cpu_system": 0.0,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21Eval",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:50.176227+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Eval.olean",
+      "G21Eval.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 1.5,
+    "env": {},
+    "exit": 0,
+    "module": "G21Eval",
+    "phase": "compile",
+    "rss_kib": 2545172,
+    "seconds": 2.14,
+    "started_utc": "2026-12-30T13:05:50.209542+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Lift.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21Lift",
+    "phase": "deps",
+    "rss_kib": 78088,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:52.356914+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Lift.olean",
+      "G21Lift.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.88,
+    "env": {},
+    "exit": 0,
+    "module": "G21Lift",
+    "phase": "compile",
+    "rss_kib": 2537720,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:05:52.391648+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21Return.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21Return",
+    "phase": "deps",
+    "rss_kib": 78100,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:53.871813+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21Return.olean",
+      "G21Return.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.85,
+    "env": {},
+    "exit": 0,
+    "module": "G21Return",
+    "phase": "compile",
+    "rss_kib": 2536580,
+    "seconds": 1.44,
+    "started_utc": "2026-12-30T13:05:53.906270+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21KLead.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21KLead",
+    "phase": "deps",
+    "rss_kib": 78092,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:55.350271+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21KLead.olean",
+      "G21KLead.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.95,
+    "env": {},
+    "exit": 0,
+    "module": "G21KLead",
+    "phase": "compile",
+    "rss_kib": 2542416,
+    "seconds": 1.55,
+    "started_utc": "2026-12-30T13:05:55.384857+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21KRem.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21KRem",
+    "phase": "deps",
+    "rss_kib": 78728,
+    "seconds": 0.14,
+    "started_utc": "2026-12-30T13:05:56.941675+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21KRem.olean",
+      "G21KRem.lean"
+    ],
+    "cpu_system": 0.55,
+    "cpu_user": 1.35,
+    "env": {},
+    "exit": 0,
+    "module": "G21KRem",
+    "phase": "compile",
+    "rss_kib": 2548636,
+    "seconds": 1.99,
+    "started_utc": "2026-12-30T13:05:57.087979+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21HMain.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21HMain",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:05:59.085852+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21HMain.olean",
+      "G21HMain.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 0.66,
+    "env": {},
+    "exit": 0,
+    "module": "G21HMain",
+    "phase": "compile",
+    "rss_kib": 2524960,
+    "seconds": 1.24,
+    "started_utc": "2026-12-30T13:05:59.120184+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21NBase.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21NBase",
+    "phase": "deps",
+    "rss_kib": 78716,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:00.362247+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21NBase.olean",
+      "G21NBase.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.29,
+    "env": {},
+    "exit": 0,
+    "module": "G21NBase",
+    "phase": "compile",
+    "rss_kib": 2551440,
+    "seconds": 1.92,
+    "started_utc": "2026-12-30T13:06:00.398006+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21TColumns.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21TColumns",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:02.323072+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21TColumns.olean",
+      "G21TColumns.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 1.14,
+    "env": {},
+    "exit": 0,
+    "module": "G21TColumns",
+    "phase": "compile",
+    "rss_kib": 2542836,
+    "seconds": 1.73,
+    "started_utc": "2026-12-30T13:06:02.356770+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21KCoeff.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21KCoeff",
+    "phase": "deps",
+    "rss_kib": 78088,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:04.095521+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21KCoeff.olean",
+      "G21KCoeff.lean"
+    ],
+    "cpu_system": 0.52,
+    "cpu_user": 1.04,
+    "env": {},
+    "exit": 0,
+    "module": "G21KCoeff",
+    "phase": "compile",
+    "rss_kib": 2534880,
+    "seconds": 1.62,
+    "started_utc": "2026-12-30T13:06:04.129846+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21N.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21N",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:05.760479+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21N.olean",
+      "G21N.lean"
+    ],
+    "cpu_system": 0.56,
+    "cpu_user": 1.4,
+    "env": {},
+    "exit": 0,
+    "module": "G21N",
+    "phase": "compile",
+    "rss_kib": 2549320,
+    "seconds": 2.06,
+    "started_utc": "2026-12-30T13:06:05.797443+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21TParts.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21TParts",
+    "phase": "deps",
+    "rss_kib": 78100,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:07.863097+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21TParts.olean",
+      "G21TParts.lean"
+    ],
+    "cpu_system": 0.57,
+    "cpu_user": 0.98,
+    "env": {},
+    "exit": 0,
+    "module": "G21TParts",
+    "phase": "compile",
+    "rss_kib": 2534968,
+    "seconds": 1.63,
+    "started_utc": "2026-12-30T13:06:07.900412+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21KEight.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21KEight",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:09.539729+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21KEight.olean",
+      "G21KEight.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.41,
+    "env": {},
+    "exit": 0,
+    "module": "G21KEight",
+    "phase": "compile",
+    "rss_kib": 2551288,
+    "seconds": 2.03,
+    "started_utc": "2026-12-30T13:06:09.576750+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21TFactors.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21TFactors",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:11.617708+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21TFactors.olean",
+      "G21TFactors.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.04,
+    "env": {},
+    "exit": 0,
+    "module": "G21TFactors",
+    "phase": "compile",
+    "rss_kib": 2546104,
+    "seconds": 1.65,
+    "started_utc": "2026-12-30T13:06:11.652026+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21KDelta.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21KDelta",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:13.307022+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21KDelta.olean",
+      "G21KDelta.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 1.02,
+    "env": {},
+    "exit": 0,
+    "module": "G21KDelta",
+    "phase": "compile",
+    "rss_kib": 2550548,
+    "seconds": 1.62,
+    "started_utc": "2026-12-30T13:06:13.341002+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21T.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21T",
+    "phase": "deps",
+    "rss_kib": 78104,
+    "seconds": 0.03,
+    "started_utc": "2026-12-30T13:06:14.970208+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "OBJECTS/G21T.olean",
+      "G21T.lean"
+    ],
+    "cpu_system": 0.53,
+    "cpu_user": 0.8,
+    "env": {},
+    "exit": 0,
+    "module": "G21T",
+    "phase": "compile",
+    "rss_kib": 2533544,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:06:15.004623+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.72,
+    "cpu_user": 0.52,
+    "env": {
+      "LEAN_SUBJECT": "Claim"
+    },
+    "exit": 0,
+    "module": "Claim",
+    "phase": "replay",
+    "rss_kib": 2314324,
+    "seconds": 1.31,
+    "started_utc": "2026-12-30T13:06:16.407362+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.64,
+    "cpu_user": 0.54,
+    "env": {
+      "LEAN_SUBJECT": "Kernel"
+    },
+    "exit": 0,
+    "module": "Kernel",
+    "phase": "replay",
+    "rss_kib": 1957368,
+    "seconds": 1.25,
+    "started_utc": "2026-12-30T13:06:17.719447+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.64,
+    "cpu_user": 0.48,
+    "env": {
+      "LEAN_SUBJECT": "BridgeAlgebra"
+    },
+    "exit": 0,
+    "module": "BridgeAlgebra",
+    "phase": "replay",
+    "rss_kib": 1928396,
+    "seconds": 1.18,
+    "started_utc": "2026-12-30T13:06:18.973427+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.76,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "Common"
+    },
+    "exit": 0,
+    "module": "Common",
+    "phase": "replay",
+    "rss_kib": 2585572,
+    "seconds": 1.42,
+    "started_utc": "2026-12-30T13:06:20.156492+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.72,
+    "cpu_user": 0.51,
+    "env": {
+      "LEAN_SUBJECT": "GridSort"
+    },
+    "exit": 0,
+    "module": "GridSort",
+    "phase": "replay",
+    "rss_kib": 2322268,
+    "seconds": 1.3,
+    "started_utc": "2026-12-30T13:06:21.578910+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.73,
+    "cpu_user": 0.67,
+    "env": {
+      "LEAN_SUBJECT": "BlockProj"
+    },
+    "exit": 0,
+    "module": "BlockProj",
+    "phase": "replay",
+    "rss_kib": 2316480,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:06:22.881563+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.74,
+    "cpu_user": 0.53,
+    "env": {
+      "LEAN_SUBJECT": "Basis"
+    },
+    "exit": 0,
+    "module": "Basis",
+    "phase": "replay",
+    "rss_kib": 2346092,
+    "seconds": 1.34,
+    "started_utc": "2026-12-30T13:06:24.359331+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.74,
+    "cpu_user": 0.8,
+    "env": {
+      "LEAN_SUBJECT": "RunWord"
+    },
+    "exit": 0,
+    "module": "RunWord",
+    "phase": "replay",
+    "rss_kib": 2333940,
+    "seconds": 1.64,
+    "started_utc": "2026-12-30T13:06:25.709406+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.75,
+    "cpu_user": 0.57,
+    "env": {
+      "LEAN_SUBJECT": "PosOps"
+    },
+    "exit": 0,
+    "module": "PosOps",
+    "phase": "replay",
+    "rss_kib": 2586724,
+    "seconds": 1.39,
+    "started_utc": "2026-12-30T13:06:27.355802+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "SeriesBase"
+    },
+    "exit": 0,
+    "module": "SeriesBase",
+    "phase": "replay",
+    "rss_kib": 2762816,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:06:28.756745+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.52,
+    "env": {
+      "LEAN_SUBJECT": "LinearDef"
+    },
+    "exit": 0,
+    "module": "LinearDef",
+    "phase": "replay",
+    "rss_kib": 2586368,
+    "seconds": 1.41,
+    "started_utc": "2026-12-30T13:06:30.286213+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.78,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "BridgeMap"
+    },
+    "exit": 0,
+    "module": "BridgeMap",
+    "phase": "replay",
+    "rss_kib": 2585648,
+    "seconds": 1.43,
+    "started_utc": "2026-12-30T13:06:31.702637+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.71,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "GridLabels"
+    },
+    "exit": 0,
+    "module": "GridLabels",
+    "phase": "replay",
+    "rss_kib": 2323088,
+    "seconds": 1.36,
+    "started_utc": "2026-12-30T13:06:33.138153+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.71,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "BlockTouch"
+    },
+    "exit": 0,
+    "module": "BlockTouch",
+    "phase": "replay",
+    "rss_kib": 2319140,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:06:34.499999+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.74,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "BridgeNat"
+    },
+    "exit": 0,
+    "module": "BridgeNat",
+    "phase": "replay",
+    "rss_kib": 2348392,
+    "seconds": 1.37,
+    "started_utc": "2026-12-30T13:06:35.904645+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.78,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "BridgeLow"
+    },
+    "exit": 0,
+    "module": "BridgeLow",
+    "phase": "replay",
+    "rss_kib": 2587868,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:06:37.283692+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.76,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "BridgeLower"
+    },
+    "exit": 0,
+    "module": "BridgeLower",
+    "phase": "replay",
+    "rss_kib": 2589916,
+    "seconds": 1.43,
+    "started_utc": "2026-12-30T13:06:38.762623+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "Weights"
+    },
+    "exit": 0,
+    "module": "Weights",
+    "phase": "replay",
+    "rss_kib": 2764852,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:06:40.197568+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "Euler"
+    },
+    "exit": 0,
+    "module": "Euler",
+    "phase": "replay",
+    "rss_kib": 2764976,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:06:41.702023+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.78,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "BridgeJet"
+    },
+    "exit": 0,
+    "module": "BridgeJet",
+    "phase": "replay",
+    "rss_kib": 2589836,
+    "seconds": 1.45,
+    "started_utc": "2026-12-30T13:06:43.205171+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.76,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "BridgeCone"
+    },
+    "exit": 0,
+    "module": "BridgeCone",
+    "phase": "replay",
+    "rss_kib": 2585952,
+    "seconds": 1.39,
+    "started_utc": "2026-12-30T13:06:44.660795+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.57,
+    "env": {
+      "LEAN_SUBJECT": "BridgeProbe"
+    },
+    "exit": 0,
+    "module": "BridgeProbe",
+    "phase": "replay",
+    "rss_kib": 2586764,
+    "seconds": 1.46,
+    "started_utc": "2026-12-30T13:06:46.058121+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.75,
+    "cpu_user": 0.64,
+    "env": {
+      "LEAN_SUBJECT": "GridWeight"
+    },
+    "exit": 0,
+    "module": "GridWeight",
+    "phase": "replay",
+    "rss_kib": 2588432,
+    "seconds": 1.46,
+    "started_utc": "2026-12-30T13:06:47.519881+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.73,
+    "cpu_user": 0.52,
+    "env": {
+      "LEAN_SUBJECT": "BlockLayout"
+    },
+    "exit": 0,
+    "module": "BlockLayout",
+    "phase": "replay",
+    "rss_kib": 2319188,
+    "seconds": 1.38,
+    "started_utc": "2026-12-30T13:06:48.989126+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "Agreement"
+    },
+    "exit": 0,
+    "module": "Agreement",
+    "phase": "replay",
+    "rss_kib": 2764352,
+    "seconds": 1.48,
+    "started_utc": "2026-12-30T13:06:50.380049+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.67,
+    "env": {
+      "LEAN_SUBJECT": "InverseJet"
+    },
+    "exit": 0,
+    "module": "InverseJet",
+    "phase": "replay",
+    "rss_kib": 2768176,
+    "seconds": 1.57,
+    "started_utc": "2026-12-30T13:06:51.866583+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "BridgeOperator"
+    },
+    "exit": 0,
+    "module": "BridgeOperator",
+    "phase": "replay",
+    "rss_kib": 2591256,
+    "seconds": 1.42,
+    "started_utc": "2026-12-30T13:06:53.443225+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.51,
+    "env": {
+      "LEAN_SUBJECT": "BridgeTriangular"
+    },
+    "exit": 0,
+    "module": "BridgeTriangular",
+    "phase": "replay",
+    "rss_kib": 2586360,
+    "seconds": 1.39,
+    "started_utc": "2026-12-30T13:06:54.874080+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "GridTransform"
+    },
+    "exit": 0,
+    "module": "GridTransform",
+    "phase": "replay",
+    "rss_kib": 2588280,
+    "seconds": 1.39,
+    "started_utc": "2026-12-30T13:06:56.271113+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "BlockDescent"
+    },
+    "exit": 0,
+    "module": "BlockDescent",
+    "phase": "replay",
+    "rss_kib": 2587964,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:06:57.666871+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.72,
+    "cpu_user": 0.53,
+    "env": {
+      "LEAN_SUBJECT": "BlockCut"
+    },
+    "exit": 0,
+    "module": "BlockCut",
+    "phase": "replay",
+    "rss_kib": 2319976,
+    "seconds": 1.32,
+    "started_utc": "2026-12-30T13:06:59.143342+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.63,
+    "env": {
+      "LEAN_SUBJECT": "GridJet"
+    },
+    "exit": 0,
+    "module": "GridJet",
+    "phase": "replay",
+    "rss_kib": 2766104,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:07:00.466372+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.76,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "BridgeLinear"
+    },
+    "exit": 0,
+    "module": "BridgeLinear",
+    "phase": "replay",
+    "rss_kib": 2590652,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:07:01.995742+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "BridgeFinal"
+    },
+    "exit": 0,
+    "module": "BridgeFinal",
+    "phase": "replay",
+    "rss_kib": 2588784,
+    "seconds": 1.41,
+    "started_utc": "2026-12-30T13:07:03.397036+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.74,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "Signed"
+    },
+    "exit": 0,
+    "module": "Signed",
+    "phase": "replay",
+    "rss_kib": 2586528,
+    "seconds": 1.4,
+    "started_utc": "2026-12-30T13:07:04.810453+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "GridOp"
+    },
+    "exit": 0,
+    "module": "GridOp",
+    "phase": "replay",
+    "rss_kib": 2588692,
+    "seconds": 1.42,
+    "started_utc": "2026-12-30T13:07:06.212718+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.76,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "BlockCount"
+    },
+    "exit": 0,
+    "module": "BlockCount",
+    "phase": "replay",
+    "rss_kib": 2588688,
+    "seconds": 1.38,
+    "started_utc": "2026-12-30T13:07:07.639620+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.54,
+    "env": {
+      "LEAN_SUBJECT": "BridgeAll"
+    },
+    "exit": 0,
+    "module": "BridgeAll",
+    "phase": "replay",
+    "rss_kib": 2593540,
+    "seconds": 1.44,
+    "started_utc": "2026-12-30T13:07:09.029011+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "Weighted"
+    },
+    "exit": 0,
+    "module": "Weighted",
+    "phase": "replay",
+    "rss_kib": 2624796,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:07:10.474125+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.68,
+    "env": {
+      "LEAN_SUBJECT": "Cells"
+    },
+    "exit": 0,
+    "module": "Cells",
+    "phase": "replay",
+    "rss_kib": 2593060,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:11.946996+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.78,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "GridFinal"
+    },
+    "exit": 0,
+    "module": "GridFinal",
+    "phase": "replay",
+    "rss_kib": 2588872,
+    "seconds": 1.41,
+    "started_utc": "2026-12-30T13:07:13.484204+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.57,
+    "env": {
+      "LEAN_SUBJECT": "BlockBinary"
+    },
+    "exit": 0,
+    "module": "BlockBinary",
+    "phase": "replay",
+    "rss_kib": 2589260,
+    "seconds": 1.45,
+    "started_utc": "2026-12-30T13:07:14.901632+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.53,
+    "env": {
+      "LEAN_SUBJECT": "BlockSub"
+    },
+    "exit": 0,
+    "module": "BlockSub",
+    "phase": "replay",
+    "rss_kib": 2589128,
+    "seconds": 1.42,
+    "started_utc": "2026-12-30T13:07:16.354818+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.74,
+    "env": {
+      "LEAN_SUBJECT": "Orbit"
+    },
+    "exit": 0,
+    "module": "Orbit",
+    "phase": "replay",
+    "rss_kib": 2592792,
+    "seconds": 1.71,
+    "started_utc": "2026-12-30T13:07:17.781020+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.94,
+    "env": {
+      "LEAN_SUBJECT": "Representative"
+    },
+    "exit": 0,
+    "module": "Representative",
+    "phase": "replay",
+    "rss_kib": 2614220,
+    "seconds": 1.83,
+    "started_utc": "2026-12-30T13:07:19.496610+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "InverseSeries"
+    },
+    "exit": 0,
+    "module": "InverseSeries",
+    "phase": "replay",
+    "rss_kib": 2768768,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:07:21.335193+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.78,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "BlockFinal"
+    },
+    "exit": 0,
+    "module": "BlockFinal",
+    "phase": "replay",
+    "rss_kib": 2589672,
+    "seconds": 1.45,
+    "started_utc": "2026-12-30T13:07:22.863504+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.64,
+    "env": {
+      "LEAN_SUBJECT": "Support"
+    },
+    "exit": 0,
+    "module": "Support",
+    "phase": "replay",
+    "rss_kib": 2590204,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:07:24.321687+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.65,
+    "env": {
+      "LEAN_SUBJECT": "RationalPart"
+    },
+    "exit": 0,
+    "module": "RationalPart",
+    "phase": "replay",
+    "rss_kib": 2769368,
+    "seconds": 1.56,
+    "started_utc": "2026-12-30T13:07:25.830764+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.77,
+    "cpu_user": 0.57,
+    "env": {
+      "LEAN_SUBJECT": "Link"
+    },
+    "exit": 0,
+    "module": "Link",
+    "phase": "replay",
+    "rss_kib": 2627656,
+    "seconds": 1.42,
+    "started_utc": "2026-12-30T13:07:27.393622+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.65,
+    "env": {
+      "LEAN_SUBJECT": "RegularCorrection"
+    },
+    "exit": 0,
+    "module": "RegularCorrection",
+    "phase": "replay",
+    "rss_kib": 2769620,
+    "seconds": 1.57,
+    "started_utc": "2026-12-30T13:07:28.822403+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "Recovery"
+    },
+    "exit": 0,
+    "module": "Recovery",
+    "phase": "replay",
+    "rss_kib": 2627980,
+    "seconds": 1.44,
+    "started_utc": "2026-12-30T13:07:30.402967+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "Eliminate"
+    },
+    "exit": 0,
+    "module": "Eliminate",
+    "phase": "replay",
+    "rss_kib": 2769752,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:31.849469+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "Components"
+    },
+    "exit": 0,
+    "module": "Components",
+    "phase": "replay",
+    "rss_kib": 2779156,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:07:33.388621+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "Absorption"
+    },
+    "exit": 0,
+    "module": "Absorption",
+    "phase": "replay",
+    "rss_kib": 2779980,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:34.886534+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "PositiveRhs"
+    },
+    "exit": 0,
+    "module": "PositiveRhs",
+    "phase": "replay",
+    "rss_kib": 2778980,
+    "seconds": 1.45,
+    "started_utc": "2026-12-30T13:07:36.419698+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.68,
+    "env": {
+      "LEAN_SUBJECT": "Examples"
+    },
+    "exit": 0,
+    "module": "Examples",
+    "phase": "replay",
+    "rss_kib": 2780376,
+    "seconds": 1.6,
+    "started_utc": "2026-12-30T13:07:37.872776+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.79,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "Theorem"
+    },
+    "exit": 0,
+    "module": "Theorem",
+    "phase": "replay",
+    "rss_kib": 2779556,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:07:39.481155+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.76,
+    "env": {
+      "LEAN_SUBJECT": "G21Geom"
+    },
+    "exit": 0,
+    "module": "G21Geom",
+    "phase": "replay",
+    "rss_kib": 2780876,
+    "seconds": 1.66,
+    "started_utc": "2026-12-30T13:07:40.959076+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "Coordinates"
+    },
+    "exit": 0,
+    "module": "Coordinates",
+    "phase": "replay",
+    "rss_kib": 2779920,
+    "seconds": 1.48,
+    "started_utc": "2026-12-30T13:07:42.625405+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "Four"
+    },
+    "exit": 0,
+    "module": "Four",
+    "phase": "replay",
+    "rss_kib": 2780424,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:44.110307+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "Identity"
+    },
+    "exit": 0,
+    "module": "Identity",
+    "phase": "replay",
+    "rss_kib": 2779076,
+    "seconds": 1.51,
+    "started_utc": "2026-12-30T13:07:45.642869+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "G21Deriv"
+    },
+    "exit": 0,
+    "module": "G21Deriv",
+    "phase": "replay",
+    "rss_kib": 2784372,
+    "seconds": 1.54,
+    "started_utc": "2026-12-30T13:07:47.163458+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.63,
+    "env": {
+      "LEAN_SUBJECT": "Rows"
+    },
+    "exit": 0,
+    "module": "Rows",
+    "phase": "replay",
+    "rss_kib": 2780488,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:48.709824+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "G21Match"
+    },
+    "exit": 0,
+    "module": "G21Match",
+    "phase": "replay",
+    "rss_kib": 2784116,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:07:50.249182+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.65,
+    "env": {
+      "LEAN_SUBJECT": "G21Weight"
+    },
+    "exit": 0,
+    "module": "G21Weight",
+    "phase": "replay",
+    "rss_kib": 2783752,
+    "seconds": 1.54,
+    "started_utc": "2026-12-30T13:07:51.754471+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "G21Table"
+    },
+    "exit": 0,
+    "module": "G21Table",
+    "phase": "replay",
+    "rss_kib": 2783428,
+    "seconds": 1.51,
+    "started_utc": "2026-12-30T13:07:53.300014+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.86,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "G21Eval"
+    },
+    "exit": 0,
+    "module": "G21Eval",
+    "phase": "replay",
+    "rss_kib": 2784292,
+    "seconds": 1.59,
+    "started_utc": "2026-12-30T13:07:54.815487+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "G21Lift"
+    },
+    "exit": 0,
+    "module": "G21Lift",
+    "phase": "replay",
+    "rss_kib": 2784548,
+    "seconds": 1.51,
+    "started_utc": "2026-12-30T13:07:56.406744+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "G21Return"
+    },
+    "exit": 0,
+    "module": "G21Return",
+    "phase": "replay",
+    "rss_kib": 2784920,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:07:57.919114+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "G21KLead"
+    },
+    "exit": 0,
+    "module": "G21KLead",
+    "phase": "replay",
+    "rss_kib": 2785176,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:07:59.453987+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "G21KRem"
+    },
+    "exit": 0,
+    "module": "G21KRem",
+    "phase": "replay",
+    "rss_kib": 2785104,
+    "seconds": 1.53,
+    "started_utc": "2026-12-30T13:08:00.963171+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.58,
+    "env": {
+      "LEAN_SUBJECT": "G21HMain"
+    },
+    "exit": 0,
+    "module": "G21HMain",
+    "phase": "replay",
+    "rss_kib": 2784264,
+    "seconds": 1.47,
+    "started_utc": "2026-12-30T13:08:02.501590+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "G21NBase"
+    },
+    "exit": 0,
+    "module": "G21NBase",
+    "phase": "replay",
+    "rss_kib": 2784912,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:08:03.981341+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.84,
+    "cpu_user": 0.56,
+    "env": {
+      "LEAN_SUBJECT": "G21TColumns"
+    },
+    "exit": 0,
+    "module": "G21TColumns",
+    "phase": "replay",
+    "rss_kib": 2785712,
+    "seconds": 1.48,
+    "started_utc": "2026-12-30T13:08:05.485706+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.6,
+    "env": {
+      "LEAN_SUBJECT": "G21KCoeff"
+    },
+    "exit": 0,
+    "module": "G21KCoeff",
+    "phase": "replay",
+    "rss_kib": 2788112,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:08:06.974640+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "G21N"
+    },
+    "exit": 0,
+    "module": "G21N",
+    "phase": "replay",
+    "rss_kib": 2785492,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:08:08.481233+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.86,
+    "cpu_user": 0.55,
+    "env": {
+      "LEAN_SUBJECT": "G21TParts"
+    },
+    "exit": 0,
+    "module": "G21TParts",
+    "phase": "replay",
+    "rss_kib": 2787724,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:08:09.982465+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.8,
+    "cpu_user": 0.62,
+    "env": {
+      "LEAN_SUBJECT": "G21KEight"
+    },
+    "exit": 0,
+    "module": "G21KEight",
+    "phase": "replay",
+    "rss_kib": 2788448,
+    "seconds": 1.5,
+    "started_utc": "2026-12-30T13:08:11.475968+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.61,
+    "env": {
+      "LEAN_SUBJECT": "G21TFactors"
+    },
+    "exit": 0,
+    "module": "G21TFactors",
+    "phase": "replay",
+    "rss_kib": 2788724,
+    "seconds": 1.51,
+    "started_utc": "2026-12-30T13:08:12.980629+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.81,
+    "cpu_user": 0.63,
+    "env": {
+      "LEAN_SUBJECT": "G21KDelta"
+    },
+    "exit": 0,
+    "module": "G21KDelta",
+    "phase": "replay",
+    "rss_kib": 2789052,
+    "seconds": 1.52,
+    "started_utc": "2026-12-30T13:08:14.492263+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.82,
+    "cpu_user": 0.59,
+    "env": {
+      "LEAN_SUBJECT": "G21T"
+    },
+    "exit": 0,
+    "module": "G21T",
+    "phase": "replay",
+    "rss_kib": 2788232,
+    "seconds": 1.49,
+    "started_utc": "2026-12-30T13:08:16.014421+00:00"
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "AUDIT/G21HAudit.lean"
+    ],
+    "cpu_system": 0.71,
+    "cpu_user": 4.78,
+    "env": {},
+    "exit": 0,
+    "module": "G21HAudit",
+    "phase": "audit",
+    "rss_kib": 2946840,
+    "seconds": 5.73,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "AUDIT/G21HTypes.lean"
+    ],
+    "cpu_system": 0.61,
+    "cpu_user": 2.14,
+    "env": {},
+    "exit": 0,
+    "module": "G21HTypes",
+    "phase": "audit",
+    "rss_kib": 2564156,
+    "seconds": 2.88,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "TOOL/bin/lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "AUDIT/G21HNegative.lean"
+    ],
+    "cpu_system": 0.5,
+    "cpu_user": 0.62,
+    "env": {},
+    "exit": 1,
+    "module": "G21HNegative",
+    "phase": "audit",
+    "rss_kib": 2512092,
+    "seconds": 1.19,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "--deps",
+      "G21HTriangle.lean"
+    ],
+    "cpu_system": 0.01,
+    "cpu_user": 0.01,
+    "env": {},
+    "exit": 0,
+    "module": "G21HTriangle",
+    "phase": "deps",
+    "rss_kib": 77408,
+    "seconds": 0.03,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "-o",
+      "G21HTriangle.olean",
+      "G21HTriangle.lean"
+    ],
+    "cpu_system": 0.54,
+    "cpu_user": 0.7,
+    "env": {},
+    "exit": 0,
+    "module": "G21HTriangle",
+    "phase": "compile",
+    "rss_kib": 2528512,
+    "seconds": 1.31,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/Replay.lean"
+    ],
+    "cpu_system": 0.83,
+    "cpu_user": 0.57,
+    "env": {
+      "LEAN_SUBJECT": "G21HTriangle"
+    },
+    "exit": 0,
+    "module": "G21HTriangle",
+    "phase": "replay",
+    "rss_kib": 2783936,
+    "seconds": 1.48,
+    "started_utc": null
+  },
+  {
+    "argv": [
+      "lean",
+      "-j1",
+      "-DwarningAsError=true",
+      "CHECKS/G21HRead.lean"
+    ],
+    "cpu_system": 0.54,
+    "cpu_user": 0.61,
+    "env": {},
+    "exit": 0,
+    "module": "G21HRead",
+    "phase": "audit",
+    "rss_kib": 2517088,
+    "seconds": 1.21,
+    "started_utc": null
+  }
+]

@@ -1,0 +1,17 @@
+PASS 1008 source entries, 2085 kernel constants ['Classical.choice', 'Quot.sound', 'propext']
+PASS 4309 external modules resolved in audit
+PASS G21H.main project closure 1298 required Basis.unique G21F.claim_from_rows Bridge.small_cases G21F.actual_expansion G21F.signed_induction G21F.row_positive G21F.row_identity G21F.independent_cut G21F.quotient_nonneg G21F.signed_jets Formal.G21L3.gp_term_cut G21.subst3_injective G21.signedLift_spec Bridge.linear_small excluded simple_two_sided Formal.all_coeff Formal.positive Formal.G21L3.small_pos Formal.G21L3.claim_via_geom G21F.match_full G21F.match_trunc G21F.truncated_positive
+PASS G21F.match_full project closure 1145 required Formal.G21L3.small_pos excluded G21F.signed_induction
+PASS G21F.truncated_positive project closure 368 required G21F.match_trunc excluded Formal.G21L3.small_pos
+PASS simple_two_sided project closure 982 required Formal.all_coeff excluded G21F.claim_from_rows
+PASS positive control: multiline axiom array
+PASS rejected extra axiom
+PASS rejected proof placeholder
+PASS rejected missing bracket
+PASS rejected duplicate
+PASS rejected truncated
+PASS rejected wrong type
+PASS rejected wrong order
+PASS rejected extra diagnostic
+PASS rejected extra premise
+PASS rejected whole-function uniqueness

@@ -1,0 +1,28 @@
+{
+  "audit_finished_utc": "2026-12-30T13:08:32.101997+00:00",
+  "core_finished_utc": "2026-12-30T13:08:17.615578+00:00",
+  "historical_graph_sha256": "152310622b00790851a1ff08962c92bc9e83457a604d4bea3c9d978f41279ca5",
+  "input_manifests": {
+    "audit-evidence.sha256": "5f67db915d5504b45d633afbc4bc9b35aea2cecfdf688bc7972ec01b0b62cb26",
+    "audit.sha256": "399e8beac90c62ba8e30e1571f849ed98124955d4e6d84ba14bdb223dd5c390f",
+    "build.sha256": "6564ea5d06d19258413be28b89ababf66cfcdb4cc2defae1b9741ea9601e4d5a",
+    "evidence.sha256": "6913468821720ab4899adc93a6342cdbf5a55c1ceffb4443cc60dbd2cfb4ccb5",
+    "extra.sha256": "b85a5cc3e01c150f4e6de787a76f744173317d906145037c7f1d49ae95da5fa5",
+    "sources.sha256": "65f38ed323d215ed5aff5c9f0adf8a9c0a73cf5884113a792a27072fa364ace3",
+    "tool.sha256": "6a778d869c2430b31c75e4949c56bb0813001bf8066033899a89c2df2764e177"
+  },
+  "original_commands": [
+    "ee92f39f08cd8e6c2f8f8cdd7106ff5644770a713d3ac9d3dc36d5c11e0e6856",
+    "9fc2fa1f204c1bf0458a0c8c0f304475d30c3eb6460f5dd0568a9f43042521bd",
+    "2b60a841fe60a44fe2f15d844a5ac70b9e721b1886b84d729cb7c0a52ea32aec"
+  ],
+  "original_input_table_sha256": "595f67f14581a8eeda6194f7e071150917eccf14caecf496026e215fc8fdc029",
+  "original_scripts": {
+    "audit.py": "2e125da32917d13d4a01960f2b685ab3464fa6c8253ad92708d4afdfb5fa2166",
+    "build.py": "c3df842b5515d8ce8d5fdd1d984afb4ec621c305ad6ecebadd629485eb27a0d7",
+    "detail.py": "13790c2dd53f15fe1cb24e6ffaabd39f102e43b0ff60b0bbf5cfa28f0a639047",
+    "validate.sh": "2d26fd891bffee7c97125fa8d5a28fef9b8fb2a1e2394a0cfc7c4b4f5daa7136",
+    "verify.sh": "2b545708d737971d73b76b3674211031b9f0008f7520f7cf1f4ec4d17a5cea54"
+  },
+  "started_utc": "2026-12-30T13:03:53.976508+00:00"
+}

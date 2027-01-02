@@ -1,0 +1,1 @@
+'SimpleTwoSided.simple_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]

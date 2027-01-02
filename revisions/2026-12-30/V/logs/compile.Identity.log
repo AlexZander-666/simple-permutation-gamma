@@ -1,0 +1,24 @@
+def SimpleTwoSided.Claim : Prop :=
+∀ (n : ℕ), 1 ≤ n → ∃ g, SimpleTwoSided.enumerator n = SimpleTwoSided.expansion n g
+def SimpleTwoSided.simple : {n : ℕ} → Equiv.Perm (Fin n) → Prop :=
+fun {n} p =>
+  ∀ (a b k : ℕ),
+    2 ≤ k → k < n → a + k ≤ n → b + k ≤ n → ¬∀ (r : Fin n), a ≤ ↑r ∧ ↑r < a + k ↔ b ≤ ↑(p r) ∧ ↑(p r) < b + k
+def SimpleTwoSided.desc : {n : ℕ} → Equiv.Perm (Fin n) → ℕ :=
+fun {n} p => {r | ∃ q, ↑q = ↑r + 1 ∧ p q < p r}.card
+def SimpleTwoSided.enumerator : ℕ → SimpleTwoSided.P :=
+fun n =>
+  ∑ p,
+    if SimpleTwoSided.simple p then
+      SimpleTwoSided.s ^ SimpleTwoSided.desc p * SimpleTwoSided.t ^ SimpleTwoSided.desc (Equiv.symm p)
+    else 0
+def SimpleTwoSided.expansion : ℕ → (ℕ → ℕ → ℕ) → SimpleTwoSided.P :=
+fun n g =>
+  ∑ i ∈ Finset.range n, ∑ j ∈ Finset.range n, if 2 * i + j ≤ n - 1 then ↑(g i j) * SimpleTwoSided.basis n i j else 0
+def SimpleTwoSided.basis : ℕ → ℕ → ℕ → SimpleTwoSided.P :=
+fun n i j =>
+  (SimpleTwoSided.s * SimpleTwoSided.t) ^ i * (SimpleTwoSided.s + SimpleTwoSided.t) ^ j *
+    (1 + SimpleTwoSided.s * SimpleTwoSided.t) ^ (n - 1 - 2 * i - j)
+SimpleTwoSided.simple_two_sided : SimpleTwoSided.Claim
+'SimpleTwoSided.simple_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_simple_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

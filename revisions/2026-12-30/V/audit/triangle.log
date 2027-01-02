@@ -1,0 +1,41 @@
+@[reducible] def SimpleTwoSided.G21H.Index : ℕ → Type :=
+fun n => { a // 2 * a.1 + a.2 ≤ n - 1 }
+def SimpleTwoSided.G21H.extend : {n : ℕ} → (G21H.Index n → ℕ) → ℕ → ℕ → ℕ :=
+fun {n} f i j => if h : 2 * i + j ≤ n - 1 then f ⟨(i, j), h⟩ else 0
+theorem SimpleTwoSided.G21H.restrict_expansion : ∀ (n : ℕ) (g : ℕ → ℕ → ℕ),
+  expansion n (G21H.extend fun a => g (↑a).1 (↑a).2) = expansion n g :=
+fun n g =>
+  Finset.sum_congr rfl fun i x =>
+    Finset.sum_congr rfl fun j x =>
+      if h : 2 * i + j ≤ n - 1 then
+        of_eq_true
+          (Eq.trans
+            (congr
+              (congrArg Eq
+                (Eq.trans (ite_cond_eq_true (↑(G21H.extend (fun a => g (↑a).1 (↑a).2) i j) * basis n i j) 0 (eq_true h))
+                  (congrFun' (congrArg HMul.hMul (congrArg Nat.cast (dite_cond_eq_true (eq_true h)))) (basis n i j))))
+              (ite_cond_eq_true (↑(g i j) * basis n i j) 0 (eq_true h)))
+            (eq_self (↑(g i j) * basis n i j)))
+      else
+        of_eq_true
+          (Eq.trans
+            (congr
+              (congrArg Eq
+                (ite_cond_eq_false (↑(G21H.extend (fun a => g (↑a).1 (↑a).2) i j) * basis n i j) 0 (eq_false h)))
+              (ite_cond_eq_false (↑(g i j) * basis n i j) 0 (eq_false h)))
+            (eq_self 0))
+theorem SimpleTwoSided.G21H.triangle : ∀ (n : ℕ), 1 ≤ n → ∃! f, enumerator n = expansion n (G21H.extend f) :=
+fun n hn =>
+  Exists.elim (G21H.main n hn) fun g hg =>
+    Exists.intro (fun a => g (↑a).1 (↑a).2)
+      ⟨Eq.trans hg.left (Eq.symm (G21H.restrict_expansion n g)), fun f hf =>
+        funext fun a =>
+          Eq.trans
+            (Eq.symm
+              (have this := dif_pos a.property;
+              this))
+            (hg.right (G21H.extend f) hf (↑a).1 (↑a).2 a.property)⟩
+'SimpleTwoSided.G21H.Index' does not depend on any axioms
+'SimpleTwoSided.G21H.extend' does not depend on any axioms
+'SimpleTwoSided.G21H.restrict_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleTwoSided.G21H.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]

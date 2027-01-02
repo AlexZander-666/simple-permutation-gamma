@@ -1,0 +1,12 @@
+AUDIT/G21HNegative.lean:8:9: error: Type mismatch
+  G21H.main
+has type
+  ∀ (n : ℕ),
+    1 ≤ n →
+      ∃ g,
+        enumerator n = expansion n g ∧
+          ∀ (h : ℕ → ℕ → ℕ), enumerator n = expansion n h → ∀ (i j : ℕ), 2 * i + j ≤ n - 1 → h i j = g i j
+but is expected to have type
+  ∀ (n : ℕ), 1 ≤ n → ∃ g, enumerator n = expansion n g ∧ ∀ (h : ℕ → ℕ → ℕ), enumerator n = expansion n h → h = g
+have this := sorry;
+this : ∀ (n : ℕ), 1 ≤ n → ∃ g, enumerator n = expansion n g ∧ ∀ (h : ℕ → ℕ → ℕ), enumerator n = expansion n h → h = g

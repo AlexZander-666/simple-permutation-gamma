@@ -1,0 +1,7 @@
+TOOL/lib/lean/Init.olean
+TOOL/lib/lean/Init.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Finite.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Basic.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Perm.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean
+PACKAGES/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean
